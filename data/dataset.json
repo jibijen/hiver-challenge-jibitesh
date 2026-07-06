@@ -1,0 +1,2562 @@
+[
+  {
+    "id": "TCK-101",
+    "category": "Account",
+    "sub_intent": "password_reset_not_received",
+    "customer_name": "Alex Kim",
+    "customer_type": "Enterprise",
+    "sentiment": "neutral",
+    "priority": "high",
+    "subject": "Unable to receive password reset email",
+    "incoming_email": "Subject: Unable to receive password reset email\n\nHello Support,\n\nI've requested a password reset 4 times but nothing has arrived in my inbox or spam folder. Could you help me regain access?\n\nThanks\n\n- Alex",
+    "company_policy_context": "If a password reset email is not received: first check spam/junk folders and add no-reply@nimbuscloud.com to safe senders; delivery can take up to 15 minutes; if still missing after 30 minutes, support can trigger a manual reset link once identity is verified via the account's registered phone or backup email.",
+    "expected_points": [
+      "mentions checking spam/junk folder",
+      "mentions the 15-30 minute delivery window",
+      "offers a manual reset after identity verification"
+    ],
+    "sent_reply": "Hi Alex, please check spam/junk and add us to safe senders first \u2014 delivery can take up to 15 minutes. If it's still missing after 30 minutes, I can trigger a manual reset once we verify your identity. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-102",
+    "category": "Account",
+    "sub_intent": "password_reset_not_received",
+    "customer_name": "Sofia Lee",
+    "customer_type": "Free",
+    "sentiment": "frustrated",
+    "priority": "high",
+    "subject": "Password reset link never arrives",
+    "incoming_email": "Subject: Password reset link never arrives\n\nHello Support,\n\nI've requested a password reset 4 times but nothing has arrived in my inbox or spam folder. Could you help me regain access?\n\nThanks\n\n- Sofia",
+    "company_policy_context": "If a password reset email is not received: first check spam/junk folders and add no-reply@nimbuscloud.com to safe senders; delivery can take up to 15 minutes; if still missing after 30 minutes, support can trigger a manual reset link once identity is verified via the account's registered phone or backup email.",
+    "expected_points": [
+      "mentions checking spam/junk folder",
+      "mentions the 15-30 minute delivery window",
+      "offers a manual reset after identity verification"
+    ],
+    "sent_reply": "Hi Sofia, please check spam/junk and add us to safe senders first \u2014 delivery can take up to 15 minutes. If it's still missing after 30 minutes, I can trigger a manual reset once we verify your identity. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-103",
+    "category": "Account",
+    "sub_intent": "password_reset_not_received",
+    "customer_name": "Ngozi Kim",
+    "customer_type": "Enterprise",
+    "sentiment": "anxious",
+    "priority": "low",
+    "subject": "Reset email not showing up",
+    "incoming_email": "Subject: Reset email not showing up\n\nHello Support,\n\nI've requested a password reset 4 times but nothing has arrived in my inbox or spam folder. Could you help me regain access?\n\nThanks\n\n- Ngozi",
+    "company_policy_context": "If a password reset email is not received: first check spam/junk folders and add no-reply@nimbuscloud.com to safe senders; delivery can take up to 15 minutes; if still missing after 30 minutes, support can trigger a manual reset link once identity is verified via the account's registered phone or backup email.",
+    "expected_points": [
+      "mentions checking spam/junk folder",
+      "mentions the 15-30 minute delivery window",
+      "offers a manual reset after identity verification"
+    ],
+    "sent_reply": "Hi Ngozi, please check spam/junk and add us to safe senders first \u2014 delivery can take up to 15 minutes. If it's still missing after 30 minutes, I can trigger a manual reset once we verify your identity. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-104",
+    "category": "Account",
+    "sub_intent": "password_reset_not_received",
+    "customer_name": "Omar Byrne",
+    "customer_type": "Pro",
+    "sentiment": "angry",
+    "priority": "medium",
+    "subject": "Unable to receive password reset email",
+    "incoming_email": "Subject: Unable to receive password reset email\n\nHello Support,\n\nI've requested a password reset 2 times but nothing has arrived in my inbox or spam folder. Could you help me regain access?\n\nThanks\n\n- Omar",
+    "company_policy_context": "If a password reset email is not received: first check spam/junk folders and add no-reply@nimbuscloud.com to safe senders; delivery can take up to 15 minutes; if still missing after 30 minutes, support can trigger a manual reset link once identity is verified via the account's registered phone or backup email.",
+    "expected_points": [
+      "mentions checking spam/junk folder",
+      "mentions the 15-30 minute delivery window",
+      "offers a manual reset after identity verification"
+    ],
+    "sent_reply": "Hi Omar, please check spam/junk and add us to safe senders first \u2014 delivery can take up to 15 minutes. If it's still missing after 30 minutes, I can trigger a manual reset once we verify your identity. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-105",
+    "category": "Account",
+    "sub_intent": "password_reset_not_received",
+    "customer_name": "Tunde Wang",
+    "customer_type": "Pro",
+    "sentiment": "angry",
+    "priority": "high",
+    "subject": "Password reset link never arrives",
+    "incoming_email": "Subject: Password reset link never arrives\n\nHello Support,\n\nI've requested a password reset 3 times but nothing has arrived in my inbox or spam folder. Could you help me regain access?\n\nThanks\n\n- Tunde",
+    "company_policy_context": "If a password reset email is not received: first check spam/junk folders and add no-reply@nimbuscloud.com to safe senders; delivery can take up to 15 minutes; if still missing after 30 minutes, support can trigger a manual reset link once identity is verified via the account's registered phone or backup email.",
+    "expected_points": [
+      "mentions checking spam/junk folder",
+      "mentions the 15-30 minute delivery window",
+      "offers a manual reset after identity verification"
+    ],
+    "sent_reply": "Hi Tunde, please check spam/junk and add us to safe senders first \u2014 delivery can take up to 15 minutes. If it's still missing after 30 minutes, I can trigger a manual reset once we verify your identity. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-106",
+    "category": "Account",
+    "sub_intent": "ownership_transfer",
+    "customer_name": "Liam Shah",
+    "customer_type": "Free",
+    "sentiment": "positive",
+    "priority": "medium",
+    "subject": "Transferring workspace ownership to a colleague",
+    "incoming_email": "Subject: Transferring workspace ownership to a colleague\n\nHi, I'm leaving the company in 12 days and need to transfer ownership of our workspace to a colleague before I lose access. What's the process?\n\n- Liam",
+    "company_policy_context": "Workspace ownership transfers require written confirmation from the CURRENT owner's registered email, naming the new owner's email; a 24-hour security hold is applied before the transfer completes, during which either party can cancel it.",
+    "expected_points": [
+      "explains confirmation must come from current owner's registered email",
+      "mentions the 24-hour hold before completion"
+    ],
+    "sent_reply": "Hi Liam, we just need written confirmation from your registered email naming the new owner. A 24-hour security hold applies before it completes. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-107",
+    "category": "Account",
+    "sub_intent": "ownership_transfer",
+    "customer_name": "Ngozi Tanaka",
+    "customer_type": "Enterprise",
+    "sentiment": "frustrated",
+    "priority": "medium",
+    "subject": "How do I hand off account ownership",
+    "incoming_email": "Subject: How do I hand off account ownership\n\nHi, I'm leaving the company in 5 days and need to transfer ownership of our workspace to a colleague before I lose access. What's the process?\n\n- Ngozi",
+    "company_policy_context": "Workspace ownership transfers require written confirmation from the CURRENT owner's registered email, naming the new owner's email; a 24-hour security hold is applied before the transfer completes, during which either party can cancel it.",
+    "expected_points": [
+      "explains confirmation must come from current owner's registered email",
+      "mentions the 24-hour hold before completion"
+    ],
+    "sent_reply": "Hi Ngozi, we just need written confirmation from your registered email naming the new owner. A 24-hour security hold applies before it completes. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-108",
+    "category": "Account",
+    "sub_intent": "ownership_transfer",
+    "customer_name": "Sam Ahmed",
+    "customer_type": "Pro",
+    "sentiment": "frustrated",
+    "priority": "medium",
+    "subject": "Need to change who owns our workspace",
+    "incoming_email": "Subject: Need to change who owns our workspace\n\nHi, I'm leaving the company in 12 days and need to transfer ownership of our workspace to a colleague before I lose access. What's the process?\n\n- Sam",
+    "company_policy_context": "Workspace ownership transfers require written confirmation from the CURRENT owner's registered email, naming the new owner's email; a 24-hour security hold is applied before the transfer completes, during which either party can cancel it.",
+    "expected_points": [
+      "explains confirmation must come from current owner's registered email",
+      "mentions the 24-hour hold before completion"
+    ],
+    "sent_reply": "Hi Sam, we just need written confirmation from your registered email naming the new owner. A 24-hour security hold applies before it completes. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-109",
+    "category": "Account",
+    "sub_intent": "ownership_transfer",
+    "customer_name": "Yuki Wang",
+    "customer_type": "Free",
+    "sentiment": "positive",
+    "priority": "high",
+    "subject": "Transferring workspace ownership to a colleague",
+    "incoming_email": "Subject: Transferring workspace ownership to a colleague\n\nHi, I'm leaving the company in 8 days and need to transfer ownership of our workspace to a colleague before I lose access. What's the process?\n\n- Yuki",
+    "company_policy_context": "Workspace ownership transfers require written confirmation from the CURRENT owner's registered email, naming the new owner's email; a 24-hour security hold is applied before the transfer completes, during which either party can cancel it.",
+    "expected_points": [
+      "explains confirmation must come from current owner's registered email",
+      "mentions the 24-hour hold before completion"
+    ],
+    "sent_reply": "Hi Yuki, we just need written confirmation from your registered email naming the new owner. A 24-hour security hold applies before it completes. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-110",
+    "category": "Account",
+    "sub_intent": "ownership_transfer",
+    "customer_name": "Maria Ahmed",
+    "customer_type": "Enterprise",
+    "sentiment": "positive",
+    "priority": "low",
+    "subject": "How do I hand off account ownership",
+    "incoming_email": "Subject: How do I hand off account ownership\n\nHi, I'm leaving the company in 12 days and need to transfer ownership of our workspace to a colleague before I lose access. What's the process?\n\n- Maria",
+    "company_policy_context": "Workspace ownership transfers require written confirmation from the CURRENT owner's registered email, naming the new owner's email; a 24-hour security hold is applied before the transfer completes, during which either party can cancel it.",
+    "expected_points": [
+      "explains confirmation must come from current owner's registered email",
+      "mentions the 24-hour hold before completion"
+    ],
+    "sent_reply": "Hi Maria, we just need written confirmation from your registered email naming the new owner. A 24-hour security hold applies before it completes. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-111",
+    "category": "Billing",
+    "sub_intent": "duplicate_charge",
+    "customer_name": "Noah Shah",
+    "customer_type": "Pro",
+    "sentiment": "neutral",
+    "priority": "low",
+    "subject": "Charged twice this month",
+    "incoming_email": "Subject: Charged twice this month\n\nI noticed two charges of $9 on my card this month for the same subscription (ticket #51347). Can you confirm this is an error and refund the duplicate?\n\n- Noah",
+    "company_policy_context": "Confirmed duplicate charges (two identical charges within the same billing cycle) are refunded automatically within 5-7 business days once verified in the payment processor logs; no manager approval is needed for a confirmed duplicate.",
+    "expected_points": [
+      "confirms duplicate charges are refunded once verified",
+      "gives the 5-7 business day refund timeline"
+    ],
+    "sent_reply": "Hi Noah, I can see the duplicate charge and confirmed duplicates are refunded within 5-7 business days once verified in our payment logs. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-112",
+    "category": "Billing",
+    "sub_intent": "duplicate_charge",
+    "customer_name": "Ethan Silva",
+    "customer_type": "Pro",
+    "sentiment": "frustrated",
+    "priority": "medium",
+    "subject": "Duplicate charge on my card",
+    "incoming_email": "Subject: Duplicate charge on my card\n\nI noticed two charges of $49 on my card this month for the same subscription (ticket #61856). Can you confirm this is an error and refund the duplicate?\n\n- Ethan",
+    "company_policy_context": "Confirmed duplicate charges (two identical charges within the same billing cycle) are refunded automatically within 5-7 business days once verified in the payment processor logs; no manager approval is needed for a confirmed duplicate.",
+    "expected_points": [
+      "confirms duplicate charges are refunded once verified",
+      "gives the 5-7 business day refund timeline"
+    ],
+    "sent_reply": "Hi Ethan, I can see the duplicate charge and confirmed duplicates are refunded within 5-7 business days once verified in our payment logs. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-113",
+    "category": "Billing",
+    "sub_intent": "duplicate_charge",
+    "customer_name": "Tunde Ahmed",
+    "customer_type": "Enterprise",
+    "sentiment": "anxious",
+    "priority": "high",
+    "subject": "Double billing issue",
+    "incoming_email": "Subject: Double billing issue\n\nI noticed two charges of $99 on my card this month for the same subscription (ticket #44438). Can you confirm this is an error and refund the duplicate?\n\n- Tunde",
+    "company_policy_context": "Confirmed duplicate charges (two identical charges within the same billing cycle) are refunded automatically within 5-7 business days once verified in the payment processor logs; no manager approval is needed for a confirmed duplicate.",
+    "expected_points": [
+      "confirms duplicate charges are refunded once verified",
+      "gives the 5-7 business day refund timeline"
+    ],
+    "sent_reply": "Hi Tunde, I can see the duplicate charge and confirmed duplicates are refunded within 5-7 business days once verified in our payment logs. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-114",
+    "category": "Billing",
+    "sub_intent": "duplicate_charge",
+    "customer_name": "Carlos Tanaka",
+    "customer_type": "Free",
+    "sentiment": "neutral",
+    "priority": "low",
+    "subject": "Charged twice this month",
+    "incoming_email": "Subject: Charged twice this month\n\nI noticed two charges of $99 on my card this month for the same subscription (ticket #74686). Can you confirm this is an error and refund the duplicate?\n\n- Carlos",
+    "company_policy_context": "Confirmed duplicate charges (two identical charges within the same billing cycle) are refunded automatically within 5-7 business days once verified in the payment processor logs; no manager approval is needed for a confirmed duplicate.",
+    "expected_points": [
+      "confirms duplicate charges are refunded once verified",
+      "gives the 5-7 business day refund timeline"
+    ],
+    "sent_reply": "Hi Carlos, I can see the duplicate charge and confirmed duplicates are refunded within 5-7 business days once verified in our payment logs. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-115",
+    "category": "Billing",
+    "sub_intent": "duplicate_charge",
+    "customer_name": "Maria Murphy",
+    "customer_type": "Pro",
+    "sentiment": "positive",
+    "priority": "medium",
+    "subject": "Duplicate charge on my card",
+    "incoming_email": "Subject: Duplicate charge on my card\n\nI noticed two charges of $49 on my card this month for the same subscription (ticket #60019). Can you confirm this is an error and refund the duplicate?\n\n- Maria",
+    "company_policy_context": "Confirmed duplicate charges (two identical charges within the same billing cycle) are refunded automatically within 5-7 business days once verified in the payment processor logs; no manager approval is needed for a confirmed duplicate.",
+    "expected_points": [
+      "confirms duplicate charges are refunded once verified",
+      "gives the 5-7 business day refund timeline"
+    ],
+    "sent_reply": "Hi Maria, I can see the duplicate charge and confirmed duplicates are refunded within 5-7 business days once verified in our payment logs. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-116",
+    "category": "Billing",
+    "sub_intent": "unexpected_price_increase",
+    "customer_name": "Sofia Kim",
+    "customer_type": "Pro",
+    "sentiment": "angry",
+    "priority": "low",
+    "subject": "Why did my subscription price go up",
+    "incoming_email": "Subject: Why did my subscription price go up\n\nMy last invoice was $9 more than usual and I don't recall being told about a price change. Can you explain why?\n\n- Sofia",
+    "company_policy_context": "Price changes take effect only after 30 days' advance email notice to the account's billing contact; if no notice was sent, the increase is reversed and the prior rate is honored for the current cycle.",
+    "expected_points": [
+      "mentions the 30-day advance notice requirement",
+      "states the increase is reversed if no notice was sent"
+    ],
+    "sent_reply": "Hi Sofia, price changes require 30 days' advance notice \u2014 if none was sent to you, we'll reverse the increase and honor your prior rate this cycle. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-117",
+    "category": "Billing",
+    "sub_intent": "unexpected_price_increase",
+    "customer_name": "Aisha Murphy",
+    "customer_type": "Free",
+    "sentiment": "positive",
+    "priority": "low",
+    "subject": "Unexpected price increase",
+    "incoming_email": "Subject: Unexpected price increase\n\nMy last invoice was $9 more than usual and I don't recall being told about a price change. Can you explain why?\n\n- Aisha",
+    "company_policy_context": "Price changes take effect only after 30 days' advance email notice to the account's billing contact; if no notice was sent, the increase is reversed and the prior rate is honored for the current cycle.",
+    "expected_points": [
+      "mentions the 30-day advance notice requirement",
+      "states the increase is reversed if no notice was sent"
+    ],
+    "sent_reply": "Hi Aisha, price changes require 30 days' advance notice \u2014 if none was sent to you, we'll reverse the increase and honor your prior rate this cycle. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-118",
+    "category": "Billing",
+    "sub_intent": "unexpected_price_increase",
+    "customer_name": "Aisha Wang",
+    "customer_type": "Enterprise",
+    "sentiment": "neutral",
+    "priority": "high",
+    "subject": "My bill is higher than usual",
+    "incoming_email": "Subject: My bill is higher than usual\n\nMy last invoice was $199 more than usual and I don't recall being told about a price change. Can you explain why?\n\n- Aisha",
+    "company_policy_context": "Price changes take effect only after 30 days' advance email notice to the account's billing contact; if no notice was sent, the increase is reversed and the prior rate is honored for the current cycle.",
+    "expected_points": [
+      "mentions the 30-day advance notice requirement",
+      "states the increase is reversed if no notice was sent"
+    ],
+    "sent_reply": "Hi Aisha, price changes require 30 days' advance notice \u2014 if none was sent to you, we'll reverse the increase and honor your prior rate this cycle. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-119",
+    "category": "Billing",
+    "sub_intent": "unexpected_price_increase",
+    "customer_name": "Noah Petrov",
+    "customer_type": "Free",
+    "sentiment": "frustrated",
+    "priority": "high",
+    "subject": "Why did my subscription price go up",
+    "incoming_email": "Subject: Why did my subscription price go up\n\nMy last invoice was $29 more than usual and I don't recall being told about a price change. Can you explain why?\n\n- Noah",
+    "company_policy_context": "Price changes take effect only after 30 days' advance email notice to the account's billing contact; if no notice was sent, the increase is reversed and the prior rate is honored for the current cycle.",
+    "expected_points": [
+      "mentions the 30-day advance notice requirement",
+      "states the increase is reversed if no notice was sent"
+    ],
+    "sent_reply": "Hi Noah, price changes require 30 days' advance notice \u2014 if none was sent to you, we'll reverse the increase and honor your prior rate this cycle. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-120",
+    "category": "Billing",
+    "sub_intent": "unexpected_price_increase",
+    "customer_name": "Sam Lee",
+    "customer_type": "Free",
+    "sentiment": "frustrated",
+    "priority": "high",
+    "subject": "Unexpected price increase",
+    "incoming_email": "Subject: Unexpected price increase\n\nMy last invoice was $199 more than usual and I don't recall being told about a price change. Can you explain why?\n\n- Sam",
+    "company_policy_context": "Price changes take effect only after 30 days' advance email notice to the account's billing contact; if no notice was sent, the increase is reversed and the prior rate is honored for the current cycle.",
+    "expected_points": [
+      "mentions the 30-day advance notice requirement",
+      "states the increase is reversed if no notice was sent"
+    ],
+    "sent_reply": "Hi Sam, price changes require 30 days' advance notice \u2014 if none was sent to you, we'll reverse the increase and honor your prior rate this cycle. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-121",
+    "category": "Technical",
+    "sub_intent": "app_not_loading",
+    "customer_name": "Elena Rossi",
+    "customer_type": "Free",
+    "sentiment": "positive",
+    "priority": "high",
+    "subject": "App stuck on loading screen",
+    "incoming_email": "Subject: App stuck on loading screen\n\nThe dashboard has been stuck on a loading spinner for 20 minutes now on Chrome. I've refreshed and cleared cache with no luck.\n\n- Elena",
+    "company_policy_context": "For a stuck loading screen: first ask the customer to try an incognito window (rules out extensions) and confirm current status at status.nimbuscloud.com; if both are clean, escalate to on-call engineering with browser + OS + timestamp.",
+    "expected_points": [
+      "suggests trying an incognito window",
+      "points to the status page",
+      "offers escalation with browser/OS/timestamp details"
+    ],
+    "sent_reply": "Hi Elena, could you try an incognito window and check status.nimbuscloud.com? If it's still stuck, send me your browser, OS, and the time it happened and I'll escalate to engineering. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-122",
+    "category": "Technical",
+    "sub_intent": "app_not_loading",
+    "customer_name": "Chen Khan",
+    "customer_type": "Enterprise",
+    "sentiment": "anxious",
+    "priority": "low",
+    "subject": "Dashboard won't load",
+    "incoming_email": "Subject: Dashboard won't load\n\nThe dashboard has been stuck on a loading spinner for 30 minutes now on Chrome. I've refreshed and cleared cache with no luck.\n\n- Chen",
+    "company_policy_context": "For a stuck loading screen: first ask the customer to try an incognito window (rules out extensions) and confirm current status at status.nimbuscloud.com; if both are clean, escalate to on-call engineering with browser + OS + timestamp.",
+    "expected_points": [
+      "suggests trying an incognito window",
+      "points to the status page",
+      "offers escalation with browser/OS/timestamp details"
+    ],
+    "sent_reply": "Hi Chen, could you try an incognito window and check status.nimbuscloud.com? If it's still stuck, send me your browser, OS, and the time it happened and I'll escalate to engineering. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-123",
+    "category": "Technical",
+    "sub_intent": "app_not_loading",
+    "customer_name": "Fatima Ahmed",
+    "customer_type": "Free",
+    "sentiment": "positive",
+    "priority": "low",
+    "subject": "Nimbus Cloud not loading at all",
+    "incoming_email": "Subject: Nimbus Cloud not loading at all\n\nThe dashboard has been stuck on a loading spinner for 8 minutes now on Chrome. I've refreshed and cleared cache with no luck.\n\n- Fatima",
+    "company_policy_context": "For a stuck loading screen: first ask the customer to try an incognito window (rules out extensions) and confirm current status at status.nimbuscloud.com; if both are clean, escalate to on-call engineering with browser + OS + timestamp.",
+    "expected_points": [
+      "suggests trying an incognito window",
+      "points to the status page",
+      "offers escalation with browser/OS/timestamp details"
+    ],
+    "sent_reply": "Hi Fatima, could you try an incognito window and check status.nimbuscloud.com? If it's still stuck, send me your browser, OS, and the time it happened and I'll escalate to engineering. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-124",
+    "category": "Technical",
+    "sub_intent": "app_not_loading",
+    "customer_name": "Jordan Lee",
+    "customer_type": "Free",
+    "sentiment": "angry",
+    "priority": "low",
+    "subject": "App stuck on loading screen",
+    "incoming_email": "Subject: App stuck on loading screen\n\nThe dashboard has been stuck on a loading spinner for 30 minutes now on Chrome. I've refreshed and cleared cache with no luck.\n\n- Jordan",
+    "company_policy_context": "For a stuck loading screen: first ask the customer to try an incognito window (rules out extensions) and confirm current status at status.nimbuscloud.com; if both are clean, escalate to on-call engineering with browser + OS + timestamp.",
+    "expected_points": [
+      "suggests trying an incognito window",
+      "points to the status page",
+      "offers escalation with browser/OS/timestamp details"
+    ],
+    "sent_reply": "Hi Jordan, could you try an incognito window and check status.nimbuscloud.com? If it's still stuck, send me your browser, OS, and the time it happened and I'll escalate to engineering. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-125",
+    "category": "Technical",
+    "sub_intent": "app_not_loading",
+    "customer_name": "Ravi Ahmed",
+    "customer_type": "Free",
+    "sentiment": "positive",
+    "priority": "high",
+    "subject": "Dashboard won't load",
+    "incoming_email": "Subject: Dashboard won't load\n\nThe dashboard has been stuck on a loading spinner for 30 minutes now on Chrome. I've refreshed and cleared cache with no luck.\n\n- Ravi",
+    "company_policy_context": "For a stuck loading screen: first ask the customer to try an incognito window (rules out extensions) and confirm current status at status.nimbuscloud.com; if both are clean, escalate to on-call engineering with browser + OS + timestamp.",
+    "expected_points": [
+      "suggests trying an incognito window",
+      "points to the status page",
+      "offers escalation with browser/OS/timestamp details"
+    ],
+    "sent_reply": "Hi Ravi, could you try an incognito window and check status.nimbuscloud.com? If it's still stuck, send me your browser, OS, and the time it happened and I'll escalate to engineering. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-126",
+    "category": "Technical",
+    "sub_intent": "export_failing",
+    "customer_name": "Elena Ahmed",
+    "customer_type": "Free",
+    "sentiment": "anxious",
+    "priority": "medium",
+    "subject": "CSV export not downloading",
+    "incoming_email": "Subject: CSV export not downloading\n\nI've been trying to export my project tasks to CSV for the last hour and nothing downloads. This is blocking a report I owe today.\n\n- Elena",
+    "company_policy_context": "Exports over 5,000 rows are generated asynchronously and emailed as a download link within 10 minutes rather than downloading instantly; under 5,000 rows should download immediately, and if it doesn't, clearing the export queue via support usually resolves it.",
+    "expected_points": [
+      "explains the 5,000-row async/email threshold",
+      "offers to clear the export queue if under that threshold"
+    ],
+    "sent_reply": "Hi Elena, exports over 5,000 rows get emailed as a link within 10 minutes instead of downloading instantly. If yours is smaller and still stuck, I can clear the export queue for you. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-127",
+    "category": "Technical",
+    "sub_intent": "export_failing",
+    "customer_name": "Grace Murphy",
+    "customer_type": "Enterprise",
+    "sentiment": "neutral",
+    "priority": "low",
+    "subject": "Can't export my tasks",
+    "incoming_email": "Subject: Can't export my tasks\n\nI've been trying to export my project tasks to CSV for the last hour and nothing downloads. This is blocking a report I owe today.\n\n- Grace",
+    "company_policy_context": "Exports over 5,000 rows are generated asynchronously and emailed as a download link within 10 minutes rather than downloading instantly; under 5,000 rows should download immediately, and if it doesn't, clearing the export queue via support usually resolves it.",
+    "expected_points": [
+      "explains the 5,000-row async/email threshold",
+      "offers to clear the export queue if under that threshold"
+    ],
+    "sent_reply": "Hi Grace, exports over 5,000 rows get emailed as a link within 10 minutes instead of downloading instantly. If yours is smaller and still stuck, I can clear the export queue for you. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-128",
+    "category": "Technical",
+    "sub_intent": "export_failing",
+    "customer_name": "Carlos Silva",
+    "customer_type": "Pro",
+    "sentiment": "frustrated",
+    "priority": "medium",
+    "subject": "Export button does nothing",
+    "incoming_email": "Subject: Export button does nothing\n\nI've been trying to export my project tasks to CSV for the last hour and nothing downloads. This is blocking a report I owe today.\n\n- Carlos",
+    "company_policy_context": "Exports over 5,000 rows are generated asynchronously and emailed as a download link within 10 minutes rather than downloading instantly; under 5,000 rows should download immediately, and if it doesn't, clearing the export queue via support usually resolves it.",
+    "expected_points": [
+      "explains the 5,000-row async/email threshold",
+      "offers to clear the export queue if under that threshold"
+    ],
+    "sent_reply": "Hi Carlos, exports over 5,000 rows get emailed as a link within 10 minutes instead of downloading instantly. If yours is smaller and still stuck, I can clear the export queue for you. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-129",
+    "category": "Technical",
+    "sub_intent": "export_failing",
+    "customer_name": "Maria Byrne",
+    "customer_type": "Enterprise",
+    "sentiment": "neutral",
+    "priority": "low",
+    "subject": "CSV export not downloading",
+    "incoming_email": "Subject: CSV export not downloading\n\nI've been trying to export my project tasks to CSV for the last hour and nothing downloads. This is blocking a report I owe today.\n\n- Maria",
+    "company_policy_context": "Exports over 5,000 rows are generated asynchronously and emailed as a download link within 10 minutes rather than downloading instantly; under 5,000 rows should download immediately, and if it doesn't, clearing the export queue via support usually resolves it.",
+    "expected_points": [
+      "explains the 5,000-row async/email threshold",
+      "offers to clear the export queue if under that threshold"
+    ],
+    "sent_reply": "Hi Maria, exports over 5,000 rows get emailed as a link within 10 minutes instead of downloading instantly. If yours is smaller and still stuck, I can clear the export queue for you. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-130",
+    "category": "Technical",
+    "sub_intent": "export_failing",
+    "customer_name": "Sofia Kim",
+    "customer_type": "Pro",
+    "sentiment": "anxious",
+    "priority": "medium",
+    "subject": "Can't export my tasks",
+    "incoming_email": "Subject: Can't export my tasks\n\nI've been trying to export my project tasks to CSV for the last hour and nothing downloads. This is blocking a report I owe today.\n\n- Sofia",
+    "company_policy_context": "Exports over 5,000 rows are generated asynchronously and emailed as a download link within 10 minutes rather than downloading instantly; under 5,000 rows should download immediately, and if it doesn't, clearing the export queue via support usually resolves it.",
+    "expected_points": [
+      "explains the 5,000-row async/email threshold",
+      "offers to clear the export queue if under that threshold"
+    ],
+    "sent_reply": "Hi Sofia, exports over 5,000 rows get emailed as a link within 10 minutes instead of downloading instantly. If yours is smaller and still stuck, I can clear the export queue for you. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-131",
+    "category": "Security",
+    "sub_intent": "suspicious_login",
+    "customer_name": "Chen Diaz",
+    "customer_type": "Pro",
+    "sentiment": "anxious",
+    "priority": "medium",
+    "subject": "Got an alert about a login I don't recognize",
+    "incoming_email": "Subject: Got an alert about a login I don't recognize\n\nI received an email saying my account was accessed from a new device/location I don't recognize. Should I be worried?\n\n- Chen",
+    "company_policy_context": "On any unrecognized-login report: immediately force-expire all active sessions, require a password reset, and enable MFA prompt on next login; no waiting period, this happens the moment the customer reports it.",
+    "expected_points": [
+      "confirms sessions will be force-expired immediately",
+      "mentions requiring a password reset and enabling MFA"
+    ],
+    "sent_reply": "Hi Chen, I've force-expired all active sessions right away and you'll be prompted to reset your password and enable MFA on next login. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-132",
+    "category": "Security",
+    "sub_intent": "suspicious_login",
+    "customer_name": "Grace Petrov",
+    "customer_type": "Enterprise",
+    "sentiment": "positive",
+    "priority": "low",
+    "subject": "Suspicious login notification",
+    "incoming_email": "Subject: Suspicious login notification\n\nI received an email saying my account was accessed from a new device/location I don't recognize. Should I be worried?\n\n- Grace",
+    "company_policy_context": "On any unrecognized-login report: immediately force-expire all active sessions, require a password reset, and enable MFA prompt on next login; no waiting period, this happens the moment the customer reports it.",
+    "expected_points": [
+      "confirms sessions will be force-expired immediately",
+      "mentions requiring a password reset and enabling MFA"
+    ],
+    "sent_reply": "Hi Grace, I've force-expired all active sessions right away and you'll be prompted to reset your password and enable MFA on next login. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-133",
+    "category": "Security",
+    "sub_intent": "suspicious_login",
+    "customer_name": "Noah Shah",
+    "customer_type": "Free",
+    "sentiment": "neutral",
+    "priority": "high",
+    "subject": "Unknown device accessed my account",
+    "incoming_email": "Subject: Unknown device accessed my account\n\nI received an email saying my account was accessed from a new device/location I don't recognize. Should I be worried?\n\n- Noah",
+    "company_policy_context": "On any unrecognized-login report: immediately force-expire all active sessions, require a password reset, and enable MFA prompt on next login; no waiting period, this happens the moment the customer reports it.",
+    "expected_points": [
+      "confirms sessions will be force-expired immediately",
+      "mentions requiring a password reset and enabling MFA"
+    ],
+    "sent_reply": "Hi Noah, I've force-expired all active sessions right away and you'll be prompted to reset your password and enable MFA on next login. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-134",
+    "category": "Security",
+    "sub_intent": "suspicious_login",
+    "customer_name": "Sam Rossi",
+    "customer_type": "Pro",
+    "sentiment": "neutral",
+    "priority": "high",
+    "subject": "Got an alert about a login I don't recognize",
+    "incoming_email": "Subject: Got an alert about a login I don't recognize\n\nI received an email saying my account was accessed from a new device/location I don't recognize. Should I be worried?\n\n- Sam",
+    "company_policy_context": "On any unrecognized-login report: immediately force-expire all active sessions, require a password reset, and enable MFA prompt on next login; no waiting period, this happens the moment the customer reports it.",
+    "expected_points": [
+      "confirms sessions will be force-expired immediately",
+      "mentions requiring a password reset and enabling MFA"
+    ],
+    "sent_reply": "Hi Sam, I've force-expired all active sessions right away and you'll be prompted to reset your password and enable MFA on next login. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-135",
+    "category": "Security",
+    "sub_intent": "suspicious_login",
+    "customer_name": "Fatima Shah",
+    "customer_type": "Enterprise",
+    "sentiment": "positive",
+    "priority": "medium",
+    "subject": "Suspicious login notification",
+    "incoming_email": "Subject: Suspicious login notification\n\nI received an email saying my account was accessed from a new device/location I don't recognize. Should I be worried?\n\n- Fatima",
+    "company_policy_context": "On any unrecognized-login report: immediately force-expire all active sessions, require a password reset, and enable MFA prompt on next login; no waiting period, this happens the moment the customer reports it.",
+    "expected_points": [
+      "confirms sessions will be force-expired immediately",
+      "mentions requiring a password reset and enabling MFA"
+    ],
+    "sent_reply": "Hi Fatima, I've force-expired all active sessions right away and you'll be prompted to reset your password and enable MFA on next login. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-136",
+    "category": "Security",
+    "sub_intent": "two_factor_locked_out",
+    "customer_name": "Liam Wang",
+    "customer_type": "Pro",
+    "sentiment": "frustrated",
+    "priority": "high",
+    "subject": "Lost my 2FA device, can't log in",
+    "incoming_email": "Subject: Lost my 2FA device, can't log in\n\nI lost the phone with my authenticator app and now can't get past the 2FA prompt to log in. How do I regain access?\n\n- Liam",
+    "company_policy_context": "Losing a 2FA device requires identity verification via a government ID match against account records before MFA is reset; backup codes (given at MFA setup) can bypass this entirely if the customer still has them.",
+    "expected_points": [
+      "asks whether the customer has backup codes",
+      "explains the government-ID verification path if not"
+    ],
+    "sent_reply": "Hi Liam, do you still have your backup codes from setup? Those work instantly. If not, we'll need a quick government ID match to reset MFA. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-137",
+    "category": "Security",
+    "sub_intent": "two_factor_locked_out",
+    "customer_name": "Aisha Haddad",
+    "customer_type": "Enterprise",
+    "sentiment": "positive",
+    "priority": "low",
+    "subject": "Locked out after losing phone",
+    "incoming_email": "Subject: Locked out after losing phone\n\nI lost the phone with my authenticator app and now can't get past the 2FA prompt to log in. How do I regain access?\n\n- Aisha",
+    "company_policy_context": "Losing a 2FA device requires identity verification via a government ID match against account records before MFA is reset; backup codes (given at MFA setup) can bypass this entirely if the customer still has them.",
+    "expected_points": [
+      "asks whether the customer has backup codes",
+      "explains the government-ID verification path if not"
+    ],
+    "sent_reply": "Hi Aisha, do you still have your backup codes from setup? Those work instantly. If not, we'll need a quick government ID match to reset MFA. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-138",
+    "category": "Security",
+    "sub_intent": "two_factor_locked_out",
+    "customer_name": "Sam Wang",
+    "customer_type": "Free",
+    "sentiment": "angry",
+    "priority": "medium",
+    "subject": "Two-factor authentication device lost",
+    "incoming_email": "Subject: Two-factor authentication device lost\n\nI lost the phone with my authenticator app and now can't get past the 2FA prompt to log in. How do I regain access?\n\n- Sam",
+    "company_policy_context": "Losing a 2FA device requires identity verification via a government ID match against account records before MFA is reset; backup codes (given at MFA setup) can bypass this entirely if the customer still has them.",
+    "expected_points": [
+      "asks whether the customer has backup codes",
+      "explains the government-ID verification path if not"
+    ],
+    "sent_reply": "Hi Sam, do you still have your backup codes from setup? Those work instantly. If not, we'll need a quick government ID match to reset MFA. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-139",
+    "category": "Security",
+    "sub_intent": "two_factor_locked_out",
+    "customer_name": "Maria Haddad",
+    "customer_type": "Enterprise",
+    "sentiment": "neutral",
+    "priority": "high",
+    "subject": "Lost my 2FA device, can't log in",
+    "incoming_email": "Subject: Lost my 2FA device, can't log in\n\nI lost the phone with my authenticator app and now can't get past the 2FA prompt to log in. How do I regain access?\n\n- Maria",
+    "company_policy_context": "Losing a 2FA device requires identity verification via a government ID match against account records before MFA is reset; backup codes (given at MFA setup) can bypass this entirely if the customer still has them.",
+    "expected_points": [
+      "asks whether the customer has backup codes",
+      "explains the government-ID verification path if not"
+    ],
+    "sent_reply": "Hi Maria, do you still have your backup codes from setup? Those work instantly. If not, we'll need a quick government ID match to reset MFA. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-140",
+    "category": "Security",
+    "sub_intent": "two_factor_locked_out",
+    "customer_name": "Sofia Khan",
+    "customer_type": "Free",
+    "sentiment": "positive",
+    "priority": "low",
+    "subject": "Locked out after losing phone",
+    "incoming_email": "Subject: Locked out after losing phone\n\nI lost the phone with my authenticator app and now can't get past the 2FA prompt to log in. How do I regain access?\n\n- Sofia",
+    "company_policy_context": "Losing a 2FA device requires identity verification via a government ID match against account records before MFA is reset; backup codes (given at MFA setup) can bypass this entirely if the customer still has them.",
+    "expected_points": [
+      "asks whether the customer has backup codes",
+      "explains the government-ID verification path if not"
+    ],
+    "sent_reply": "Hi Sofia, do you still have your backup codes from setup? Those work instantly. If not, we'll need a quick government ID match to reset MFA. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-141",
+    "category": "API",
+    "sub_intent": "rate_limit_errors",
+    "customer_name": "Liam Khan",
+    "customer_type": "Enterprise",
+    "sentiment": "angry",
+    "priority": "high",
+    "subject": "Getting 429 rate limit errors",
+    "incoming_email": "Subject: Getting 429 rate limit errors\n\nOur integration keeps hitting 429 errors even though we're well under what I thought the limit was. Ticket #54942.\n\n- Liam",
+    "company_policy_context": "API rate limit is 600 requests/minute per API key on the Pro plan and 2,000/minute on Enterprise; 429s beyond that reflect burst traffic, not a bug, and are resolved by adding exponential backoff or requesting a temporary limit increase for migrations.",
+    "expected_points": [
+      "states the correct requests/minute limit for the plan",
+      "suggests exponential backoff or a temporary increase"
+    ],
+    "sent_reply": "Hi Liam, your plan's limit is 600 requests/minute (2,000 on Enterprise) \u2014 429s past that are burst traffic. I'd suggest exponential backoff, or I can request a temporary increase if you're mid-migration. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-142",
+    "category": "API",
+    "sub_intent": "rate_limit_errors",
+    "customer_name": "Elena Byrne",
+    "customer_type": "Free",
+    "sentiment": "neutral",
+    "priority": "medium",
+    "subject": "API rate limited constantly",
+    "incoming_email": "Subject: API rate limited constantly\n\nOur integration keeps hitting 429 errors even though we're well under what I thought the limit was. Ticket #65518.\n\n- Elena",
+    "company_policy_context": "API rate limit is 600 requests/minute per API key on the Pro plan and 2,000/minute on Enterprise; 429s beyond that reflect burst traffic, not a bug, and are resolved by adding exponential backoff or requesting a temporary limit increase for migrations.",
+    "expected_points": [
+      "states the correct requests/minute limit for the plan",
+      "suggests exponential backoff or a temporary increase"
+    ],
+    "sent_reply": "Hi Elena, your plan's limit is 600 requests/minute (2,000 on Enterprise) \u2014 429s past that are burst traffic. I'd suggest exponential backoff, or I can request a temporary increase if you're mid-migration. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-143",
+    "category": "API",
+    "sub_intent": "rate_limit_errors",
+    "customer_name": "Tunde Byrne",
+    "customer_type": "Pro",
+    "sentiment": "positive",
+    "priority": "low",
+    "subject": "Too many requests error from your API",
+    "incoming_email": "Subject: Too many requests error from your API\n\nOur integration keeps hitting 429 errors even though we're well under what I thought the limit was. Ticket #82309.\n\n- Tunde",
+    "company_policy_context": "API rate limit is 600 requests/minute per API key on the Pro plan and 2,000/minute on Enterprise; 429s beyond that reflect burst traffic, not a bug, and are resolved by adding exponential backoff or requesting a temporary limit increase for migrations.",
+    "expected_points": [
+      "states the correct requests/minute limit for the plan",
+      "suggests exponential backoff or a temporary increase"
+    ],
+    "sent_reply": "Hi Tunde, your plan's limit is 600 requests/minute (2,000 on Enterprise) \u2014 429s past that are burst traffic. I'd suggest exponential backoff, or I can request a temporary increase if you're mid-migration. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-144",
+    "category": "API",
+    "sub_intent": "rate_limit_errors",
+    "customer_name": "Alex Lee",
+    "customer_type": "Enterprise",
+    "sentiment": "positive",
+    "priority": "low",
+    "subject": "Getting 429 rate limit errors",
+    "incoming_email": "Subject: Getting 429 rate limit errors\n\nOur integration keeps hitting 429 errors even though we're well under what I thought the limit was. Ticket #14722.\n\n- Alex",
+    "company_policy_context": "API rate limit is 600 requests/minute per API key on the Pro plan and 2,000/minute on Enterprise; 429s beyond that reflect burst traffic, not a bug, and are resolved by adding exponential backoff or requesting a temporary limit increase for migrations.",
+    "expected_points": [
+      "states the correct requests/minute limit for the plan",
+      "suggests exponential backoff or a temporary increase"
+    ],
+    "sent_reply": "Hi Alex, your plan's limit is 600 requests/minute (2,000 on Enterprise) \u2014 429s past that are burst traffic. I'd suggest exponential backoff, or I can request a temporary increase if you're mid-migration. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-145",
+    "category": "API",
+    "sub_intent": "rate_limit_errors",
+    "customer_name": "Grace Novak",
+    "customer_type": "Free",
+    "sentiment": "frustrated",
+    "priority": "high",
+    "subject": "API rate limited constantly",
+    "incoming_email": "Subject: API rate limited constantly\n\nOur integration keeps hitting 429 errors even though we're well under what I thought the limit was. Ticket #15229.\n\n- Grace",
+    "company_policy_context": "API rate limit is 600 requests/minute per API key on the Pro plan and 2,000/minute on Enterprise; 429s beyond that reflect burst traffic, not a bug, and are resolved by adding exponential backoff or requesting a temporary limit increase for migrations.",
+    "expected_points": [
+      "states the correct requests/minute limit for the plan",
+      "suggests exponential backoff or a temporary increase"
+    ],
+    "sent_reply": "Hi Grace, your plan's limit is 600 requests/minute (2,000 on Enterprise) \u2014 429s past that are burst traffic. I'd suggest exponential backoff, or I can request a temporary increase if you're mid-migration. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-146",
+    "category": "API",
+    "sub_intent": "webhook_not_firing",
+    "customer_name": "Alex Tanaka",
+    "customer_type": "Free",
+    "sentiment": "frustrated",
+    "priority": "low",
+    "subject": "Webhooks stopped firing",
+    "incoming_email": "Subject: Webhooks stopped firing\n\nOur webhook endpoint stopped receiving events 45 days ago with no changes on our end. Is something wrong on your side?\n\n- Alex",
+    "company_policy_context": "Webhooks are automatically disabled after 20 consecutive delivery failures (e.g. endpoint returning non-2xx) to avoid retry storms; re-enabling requires confirming the endpoint now returns 2xx, then a manual re-enable from the dashboard or support.",
+    "expected_points": [
+      "explains the 20-consecutive-failure auto-disable rule",
+      "asks to confirm the endpoint now returns 2xx before re-enabling"
+    ],
+    "sent_reply": "Hi Alex, webhooks auto-disable after 20 consecutive failures to prevent retry storms \u2014 that's likely what happened. Once your endpoint returns 2xx again, I can re-enable it. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-147",
+    "category": "API",
+    "sub_intent": "webhook_not_firing",
+    "customer_name": "Maria Murphy",
+    "customer_type": "Enterprise",
+    "sentiment": "frustrated",
+    "priority": "medium",
+    "subject": "Not receiving webhook events",
+    "incoming_email": "Subject: Not receiving webhook events\n\nOur webhook endpoint stopped receiving events 5 days ago with no changes on our end. Is something wrong on your side?\n\n- Maria",
+    "company_policy_context": "Webhooks are automatically disabled after 20 consecutive delivery failures (e.g. endpoint returning non-2xx) to avoid retry storms; re-enabling requires confirming the endpoint now returns 2xx, then a manual re-enable from the dashboard or support.",
+    "expected_points": [
+      "explains the 20-consecutive-failure auto-disable rule",
+      "asks to confirm the endpoint now returns 2xx before re-enabling"
+    ],
+    "sent_reply": "Hi Maria, webhooks auto-disable after 20 consecutive failures to prevent retry storms \u2014 that's likely what happened. Once your endpoint returns 2xx again, I can re-enable it. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-148",
+    "category": "API",
+    "sub_intent": "webhook_not_firing",
+    "customer_name": "Maria Okafor",
+    "customer_type": "Free",
+    "sentiment": "anxious",
+    "priority": "medium",
+    "subject": "Webhook endpoint isn't getting called",
+    "incoming_email": "Subject: Webhook endpoint isn't getting called\n\nOur webhook endpoint stopped receiving events 45 days ago with no changes on our end. Is something wrong on your side?\n\n- Maria",
+    "company_policy_context": "Webhooks are automatically disabled after 20 consecutive delivery failures (e.g. endpoint returning non-2xx) to avoid retry storms; re-enabling requires confirming the endpoint now returns 2xx, then a manual re-enable from the dashboard or support.",
+    "expected_points": [
+      "explains the 20-consecutive-failure auto-disable rule",
+      "asks to confirm the endpoint now returns 2xx before re-enabling"
+    ],
+    "sent_reply": "Hi Maria, webhooks auto-disable after 20 consecutive failures to prevent retry storms \u2014 that's likely what happened. Once your endpoint returns 2xx again, I can re-enable it. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-149",
+    "category": "API",
+    "sub_intent": "webhook_not_firing",
+    "customer_name": "Aisha Ahmed",
+    "customer_type": "Pro",
+    "sentiment": "angry",
+    "priority": "low",
+    "subject": "Webhooks stopped firing",
+    "incoming_email": "Subject: Webhooks stopped firing\n\nOur webhook endpoint stopped receiving events 3 days ago with no changes on our end. Is something wrong on your side?\n\n- Aisha",
+    "company_policy_context": "Webhooks are automatically disabled after 20 consecutive delivery failures (e.g. endpoint returning non-2xx) to avoid retry storms; re-enabling requires confirming the endpoint now returns 2xx, then a manual re-enable from the dashboard or support.",
+    "expected_points": [
+      "explains the 20-consecutive-failure auto-disable rule",
+      "asks to confirm the endpoint now returns 2xx before re-enabling"
+    ],
+    "sent_reply": "Hi Aisha, webhooks auto-disable after 20 consecutive failures to prevent retry storms \u2014 that's likely what happened. Once your endpoint returns 2xx again, I can re-enable it. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-150",
+    "category": "API",
+    "sub_intent": "webhook_not_firing",
+    "customer_name": "Liam Tanaka",
+    "customer_type": "Pro",
+    "sentiment": "neutral",
+    "priority": "low",
+    "subject": "Not receiving webhook events",
+    "incoming_email": "Subject: Not receiving webhook events\n\nOur webhook endpoint stopped receiving events 20 days ago with no changes on our end. Is something wrong on your side?\n\n- Liam",
+    "company_policy_context": "Webhooks are automatically disabled after 20 consecutive delivery failures (e.g. endpoint returning non-2xx) to avoid retry storms; re-enabling requires confirming the endpoint now returns 2xx, then a manual re-enable from the dashboard or support.",
+    "expected_points": [
+      "explains the 20-consecutive-failure auto-disable rule",
+      "asks to confirm the endpoint now returns 2xx before re-enabling"
+    ],
+    "sent_reply": "Hi Liam, webhooks auto-disable after 20 consecutive failures to prevent retry storms \u2014 that's likely what happened. Once your endpoint returns 2xx again, I can re-enable it. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-151",
+    "category": "Subscription",
+    "sub_intent": "downgrade_timing",
+    "customer_name": "Liam Rossi",
+    "customer_type": "Pro",
+    "sentiment": "angry",
+    "priority": "high",
+    "subject": "When does my downgrade take effect",
+    "incoming_email": "Subject: When does my downgrade take effect\n\nI downgraded from Pro to Free but I'm still being charged the Pro rate. When does the downgrade actually apply?\n\n- Liam",
+    "company_policy_context": "Downgrades take effect at the START of the next billing cycle, not immediately; the customer keeps Pro features and is billed at the Pro rate until that cycle ends, then moves to Free automatically with no further charge.",
+    "expected_points": [
+      "explains downgrade applies at next billing cycle, not immediately",
+      "confirms no further charge after that"
+    ],
+    "sent_reply": "Hi Liam, downgrades apply at the start of your next billing cycle, so you'll keep Pro until then with no further charge after. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-152",
+    "category": "Subscription",
+    "sub_intent": "downgrade_timing",
+    "customer_name": "Noah Murphy",
+    "customer_type": "Free",
+    "sentiment": "angry",
+    "priority": "low",
+    "subject": "Downgrading plan, when does it apply",
+    "incoming_email": "Subject: Downgrading plan, when does it apply\n\nI downgraded from Pro to Free but I'm still being charged the Pro rate. When does the downgrade actually apply?\n\n- Noah",
+    "company_policy_context": "Downgrades take effect at the START of the next billing cycle, not immediately; the customer keeps Pro features and is billed at the Pro rate until that cycle ends, then moves to Free automatically with no further charge.",
+    "expected_points": [
+      "explains downgrade applies at next billing cycle, not immediately",
+      "confirms no further charge after that"
+    ],
+    "sent_reply": "Hi Noah, downgrades apply at the start of your next billing cycle, so you'll keep Pro until then with no further charge after. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-153",
+    "category": "Subscription",
+    "sub_intent": "downgrade_timing",
+    "customer_name": "Grace Kim",
+    "customer_type": "Pro",
+    "sentiment": "anxious",
+    "priority": "low",
+    "subject": "Confused about downgrade timing",
+    "incoming_email": "Subject: Confused about downgrade timing\n\nI downgraded from Pro to Free but I'm still being charged the Pro rate. When does the downgrade actually apply?\n\n- Grace",
+    "company_policy_context": "Downgrades take effect at the START of the next billing cycle, not immediately; the customer keeps Pro features and is billed at the Pro rate until that cycle ends, then moves to Free automatically with no further charge.",
+    "expected_points": [
+      "explains downgrade applies at next billing cycle, not immediately",
+      "confirms no further charge after that"
+    ],
+    "sent_reply": "Hi Grace, downgrades apply at the start of your next billing cycle, so you'll keep Pro until then with no further charge after. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-154",
+    "category": "Subscription",
+    "sub_intent": "downgrade_timing",
+    "customer_name": "Noah Silva",
+    "customer_type": "Pro",
+    "sentiment": "anxious",
+    "priority": "medium",
+    "subject": "When does my downgrade take effect",
+    "incoming_email": "Subject: When does my downgrade take effect\n\nI downgraded from Pro to Free but I'm still being charged the Pro rate. When does the downgrade actually apply?\n\n- Noah",
+    "company_policy_context": "Downgrades take effect at the START of the next billing cycle, not immediately; the customer keeps Pro features and is billed at the Pro rate until that cycle ends, then moves to Free automatically with no further charge.",
+    "expected_points": [
+      "explains downgrade applies at next billing cycle, not immediately",
+      "confirms no further charge after that"
+    ],
+    "sent_reply": "Hi Noah, downgrades apply at the start of your next billing cycle, so you'll keep Pro until then with no further charge after. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-155",
+    "category": "Subscription",
+    "sub_intent": "downgrade_timing",
+    "customer_name": "Carlos Khan",
+    "customer_type": "Pro",
+    "sentiment": "frustrated",
+    "priority": "high",
+    "subject": "Downgrading plan, when does it apply",
+    "incoming_email": "Subject: Downgrading plan, when does it apply\n\nI downgraded from Pro to Free but I'm still being charged the Pro rate. When does the downgrade actually apply?\n\n- Carlos",
+    "company_policy_context": "Downgrades take effect at the START of the next billing cycle, not immediately; the customer keeps Pro features and is billed at the Pro rate until that cycle ends, then moves to Free automatically with no further charge.",
+    "expected_points": [
+      "explains downgrade applies at next billing cycle, not immediately",
+      "confirms no further charge after that"
+    ],
+    "sent_reply": "Hi Carlos, downgrades apply at the start of your next billing cycle, so you'll keep Pro until then with no further charge after. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-156",
+    "category": "Subscription",
+    "sub_intent": "seat_count_change",
+    "customer_name": "Ethan Khan",
+    "customer_type": "Pro",
+    "sentiment": "frustrated",
+    "priority": "medium",
+    "subject": "How do I add more seats",
+    "incoming_email": "Subject: How do I add more seats\n\nWe need to go from 10 to 15 seats on our plan. Is that prorated or do we pay full price for the extra seats this month?\n\n- Ethan",
+    "company_policy_context": "Adding seats mid-cycle is prorated for the remaining days in the current billing cycle and charged immediately; removing seats mid-cycle takes effect at the next renewal with no partial refund for the current cycle.",
+    "expected_points": [
+      "explains added seats are prorated and charged immediately",
+      "explains removed seats take effect next renewal, no partial refund"
+    ],
+    "sent_reply": "Hi Ethan, adding seats is prorated for the rest of this cycle and charged now; removals apply at next renewal with no partial refund. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-157",
+    "category": "Subscription",
+    "sub_intent": "seat_count_change",
+    "customer_name": "Ethan Silva",
+    "customer_type": "Enterprise",
+    "sentiment": "anxious",
+    "priority": "high",
+    "subject": "Need to reduce number of seats",
+    "incoming_email": "Subject: Need to reduce number of seats\n\nWe need to go from 10 to 15 seats on our plan. Is that prorated or do we pay full price for the extra seats this month?\n\n- Ethan",
+    "company_policy_context": "Adding seats mid-cycle is prorated for the remaining days in the current billing cycle and charged immediately; removing seats mid-cycle takes effect at the next renewal with no partial refund for the current cycle.",
+    "expected_points": [
+      "explains added seats are prorated and charged immediately",
+      "explains removed seats take effect next renewal, no partial refund"
+    ],
+    "sent_reply": "Hi Ethan, adding seats is prorated for the rest of this cycle and charged now; removals apply at next renewal with no partial refund. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-158",
+    "category": "Subscription",
+    "sub_intent": "seat_count_change",
+    "customer_name": "Maria Lee",
+    "customer_type": "Pro",
+    "sentiment": "neutral",
+    "priority": "low",
+    "subject": "Changing seat count mid-cycle",
+    "incoming_email": "Subject: Changing seat count mid-cycle\n\nWe need to go from 10 to 15 seats on our plan. Is that prorated or do we pay full price for the extra seats this month?\n\n- Maria",
+    "company_policy_context": "Adding seats mid-cycle is prorated for the remaining days in the current billing cycle and charged immediately; removing seats mid-cycle takes effect at the next renewal with no partial refund for the current cycle.",
+    "expected_points": [
+      "explains added seats are prorated and charged immediately",
+      "explains removed seats take effect next renewal, no partial refund"
+    ],
+    "sent_reply": "Hi Maria, adding seats is prorated for the rest of this cycle and charged now; removals apply at next renewal with no partial refund. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-159",
+    "category": "Subscription",
+    "sub_intent": "seat_count_change",
+    "customer_name": "Aisha Ahmed",
+    "customer_type": "Pro",
+    "sentiment": "positive",
+    "priority": "low",
+    "subject": "How do I add more seats",
+    "incoming_email": "Subject: How do I add more seats\n\nWe need to go from 10 to 15 seats on our plan. Is that prorated or do we pay full price for the extra seats this month?\n\n- Aisha",
+    "company_policy_context": "Adding seats mid-cycle is prorated for the remaining days in the current billing cycle and charged immediately; removing seats mid-cycle takes effect at the next renewal with no partial refund for the current cycle.",
+    "expected_points": [
+      "explains added seats are prorated and charged immediately",
+      "explains removed seats take effect next renewal, no partial refund"
+    ],
+    "sent_reply": "Hi Aisha, adding seats is prorated for the rest of this cycle and charged now; removals apply at next renewal with no partial refund. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-160",
+    "category": "Subscription",
+    "sub_intent": "seat_count_change",
+    "customer_name": "Omar Murphy",
+    "customer_type": "Pro",
+    "sentiment": "frustrated",
+    "priority": "low",
+    "subject": "Need to reduce number of seats",
+    "incoming_email": "Subject: Need to reduce number of seats\n\nWe need to go from 10 to 15 seats on our plan. Is that prorated or do we pay full price for the extra seats this month?\n\n- Omar",
+    "company_policy_context": "Adding seats mid-cycle is prorated for the remaining days in the current billing cycle and charged immediately; removing seats mid-cycle takes effect at the next renewal with no partial refund for the current cycle.",
+    "expected_points": [
+      "explains added seats are prorated and charged immediately",
+      "explains removed seats take effect next renewal, no partial refund"
+    ],
+    "sent_reply": "Hi Omar, adding seats is prorated for the rest of this cycle and charged now; removals apply at next renewal with no partial refund. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-161",
+    "category": "Integrations",
+    "sub_intent": "slack_integration_broken",
+    "customer_name": "Jordan Okafor",
+    "customer_type": "Free",
+    "sentiment": "positive",
+    "priority": "low",
+    "subject": "Slack integration stopped posting",
+    "incoming_email": "Subject: Slack integration stopped posting\n\nOur Slack channel stopped getting task notifications about 5 days ago. Nothing changed on our Slack side.\n\n- Jordan",
+    "company_policy_context": "Slack integration tokens expire after 90 days of the connecting user having no Nimbus Cloud login activity; fix is reconnecting via Settings > Integrations > Slack, which refreshes the token without losing channel configuration.",
+    "expected_points": [
+      "explains the 90-day inactive-token expiry",
+      "gives the reconnect path that preserves channel config"
+    ],
+    "sent_reply": "Hi Jordan, Slack tokens expire after 90 days of inactivity on the connecting login \u2014 reconnecting via Settings > Integrations > Slack refreshes it without losing your channel setup. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-162",
+    "category": "Integrations",
+    "sub_intent": "slack_integration_broken",
+    "customer_name": "Alex Haddad",
+    "customer_type": "Enterprise",
+    "sentiment": "positive",
+    "priority": "medium",
+    "subject": "Notifications not showing in Slack",
+    "incoming_email": "Subject: Notifications not showing in Slack\n\nOur Slack channel stopped getting task notifications about 45 days ago. Nothing changed on our Slack side.\n\n- Alex",
+    "company_policy_context": "Slack integration tokens expire after 90 days of the connecting user having no Nimbus Cloud login activity; fix is reconnecting via Settings > Integrations > Slack, which refreshes the token without losing channel configuration.",
+    "expected_points": [
+      "explains the 90-day inactive-token expiry",
+      "gives the reconnect path that preserves channel config"
+    ],
+    "sent_reply": "Hi Alex, Slack tokens expire after 90 days of inactivity on the connecting login \u2014 reconnecting via Settings > Integrations > Slack refreshes it without losing your channel setup. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-163",
+    "category": "Integrations",
+    "sub_intent": "slack_integration_broken",
+    "customer_name": "Omar Murphy",
+    "customer_type": "Pro",
+    "sentiment": "frustrated",
+    "priority": "high",
+    "subject": "Slack connection seems broken",
+    "incoming_email": "Subject: Slack connection seems broken\n\nOur Slack channel stopped getting task notifications about 12 days ago. Nothing changed on our Slack side.\n\n- Omar",
+    "company_policy_context": "Slack integration tokens expire after 90 days of the connecting user having no Nimbus Cloud login activity; fix is reconnecting via Settings > Integrations > Slack, which refreshes the token without losing channel configuration.",
+    "expected_points": [
+      "explains the 90-day inactive-token expiry",
+      "gives the reconnect path that preserves channel config"
+    ],
+    "sent_reply": "Hi Omar, Slack tokens expire after 90 days of inactivity on the connecting login \u2014 reconnecting via Settings > Integrations > Slack refreshes it without losing your channel setup. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-164",
+    "category": "Integrations",
+    "sub_intent": "slack_integration_broken",
+    "customer_name": "Liam Petrov",
+    "customer_type": "Enterprise",
+    "sentiment": "angry",
+    "priority": "low",
+    "subject": "Slack integration stopped posting",
+    "incoming_email": "Subject: Slack integration stopped posting\n\nOur Slack channel stopped getting task notifications about 5 days ago. Nothing changed on our Slack side.\n\n- Liam",
+    "company_policy_context": "Slack integration tokens expire after 90 days of the connecting user having no Nimbus Cloud login activity; fix is reconnecting via Settings > Integrations > Slack, which refreshes the token without losing channel configuration.",
+    "expected_points": [
+      "explains the 90-day inactive-token expiry",
+      "gives the reconnect path that preserves channel config"
+    ],
+    "sent_reply": "Hi Liam, Slack tokens expire after 90 days of inactivity on the connecting login \u2014 reconnecting via Settings > Integrations > Slack refreshes it without losing your channel setup. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-165",
+    "category": "Integrations",
+    "sub_intent": "slack_integration_broken",
+    "customer_name": "Liam Silva",
+    "customer_type": "Free",
+    "sentiment": "anxious",
+    "priority": "high",
+    "subject": "Notifications not showing in Slack",
+    "incoming_email": "Subject: Notifications not showing in Slack\n\nOur Slack channel stopped getting task notifications about 20 days ago. Nothing changed on our Slack side.\n\n- Liam",
+    "company_policy_context": "Slack integration tokens expire after 90 days of the connecting user having no Nimbus Cloud login activity; fix is reconnecting via Settings > Integrations > Slack, which refreshes the token without losing channel configuration.",
+    "expected_points": [
+      "explains the 90-day inactive-token expiry",
+      "gives the reconnect path that preserves channel config"
+    ],
+    "sent_reply": "Hi Liam, Slack tokens expire after 90 days of inactivity on the connecting login \u2014 reconnecting via Settings > Integrations > Slack refreshes it without losing your channel setup. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-166",
+    "category": "Integrations",
+    "sub_intent": "calendar_sync_issue",
+    "customer_name": "Tunde Wang",
+    "customer_type": "Pro",
+    "sentiment": "anxious",
+    "priority": "low",
+    "subject": "Google Calendar sync missing events",
+    "incoming_email": "Subject: Google Calendar sync missing events\n\nTasks with due dates aren't showing up in my synced Google Calendar anymore. Ticket #53369.\n\n- Tunde",
+    "company_policy_context": "Calendar sync runs on a 15-minute polling interval, not real-time; if events are missing beyond that window, the fix is disconnecting and reconnecting the calendar under Settings > Integrations > Calendar, which forces a full re-sync.",
+    "expected_points": [
+      "explains the 15-minute polling interval",
+      "gives the disconnect/reconnect fix for a full re-sync"
+    ],
+    "sent_reply": "Hi Tunde, sync runs every 15 minutes rather than instantly \u2014 if it's been longer than that, disconnecting and reconnecting your calendar under Settings > Integrations forces a full re-sync. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-167",
+    "category": "Integrations",
+    "sub_intent": "calendar_sync_issue",
+    "customer_name": "Chen Murphy",
+    "customer_type": "Pro",
+    "sentiment": "anxious",
+    "priority": "low",
+    "subject": "Calendar integration out of date",
+    "incoming_email": "Subject: Calendar integration out of date\n\nTasks with due dates aren't showing up in my synced Google Calendar anymore. Ticket #12560.\n\n- Chen",
+    "company_policy_context": "Calendar sync runs on a 15-minute polling interval, not real-time; if events are missing beyond that window, the fix is disconnecting and reconnecting the calendar under Settings > Integrations > Calendar, which forces a full re-sync.",
+    "expected_points": [
+      "explains the 15-minute polling interval",
+      "gives the disconnect/reconnect fix for a full re-sync"
+    ],
+    "sent_reply": "Hi Chen, sync runs every 15 minutes rather than instantly \u2014 if it's been longer than that, disconnecting and reconnecting your calendar under Settings > Integrations forces a full re-sync. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-168",
+    "category": "Integrations",
+    "sub_intent": "calendar_sync_issue",
+    "customer_name": "Yuki Khan",
+    "customer_type": "Enterprise",
+    "sentiment": "positive",
+    "priority": "high",
+    "subject": "Tasks not showing in my calendar",
+    "incoming_email": "Subject: Tasks not showing in my calendar\n\nTasks with due dates aren't showing up in my synced Google Calendar anymore. Ticket #64921.\n\n- Yuki",
+    "company_policy_context": "Calendar sync runs on a 15-minute polling interval, not real-time; if events are missing beyond that window, the fix is disconnecting and reconnecting the calendar under Settings > Integrations > Calendar, which forces a full re-sync.",
+    "expected_points": [
+      "explains the 15-minute polling interval",
+      "gives the disconnect/reconnect fix for a full re-sync"
+    ],
+    "sent_reply": "Hi Yuki, sync runs every 15 minutes rather than instantly \u2014 if it's been longer than that, disconnecting and reconnecting your calendar under Settings > Integrations forces a full re-sync. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-169",
+    "category": "Integrations",
+    "sub_intent": "calendar_sync_issue",
+    "customer_name": "Fatima Petrov",
+    "customer_type": "Pro",
+    "sentiment": "angry",
+    "priority": "high",
+    "subject": "Google Calendar sync missing events",
+    "incoming_email": "Subject: Google Calendar sync missing events\n\nTasks with due dates aren't showing up in my synced Google Calendar anymore. Ticket #73654.\n\n- Fatima",
+    "company_policy_context": "Calendar sync runs on a 15-minute polling interval, not real-time; if events are missing beyond that window, the fix is disconnecting and reconnecting the calendar under Settings > Integrations > Calendar, which forces a full re-sync.",
+    "expected_points": [
+      "explains the 15-minute polling interval",
+      "gives the disconnect/reconnect fix for a full re-sync"
+    ],
+    "sent_reply": "Hi Fatima, sync runs every 15 minutes rather than instantly \u2014 if it's been longer than that, disconnecting and reconnecting your calendar under Settings > Integrations forces a full re-sync. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-170",
+    "category": "Integrations",
+    "sub_intent": "calendar_sync_issue",
+    "customer_name": "Carlos Rossi",
+    "customer_type": "Pro",
+    "sentiment": "positive",
+    "priority": "high",
+    "subject": "Calendar integration out of date",
+    "incoming_email": "Subject: Calendar integration out of date\n\nTasks with due dates aren't showing up in my synced Google Calendar anymore. Ticket #80008.\n\n- Carlos",
+    "company_policy_context": "Calendar sync runs on a 15-minute polling interval, not real-time; if events are missing beyond that window, the fix is disconnecting and reconnecting the calendar under Settings > Integrations > Calendar, which forces a full re-sync.",
+    "expected_points": [
+      "explains the 15-minute polling interval",
+      "gives the disconnect/reconnect fix for a full re-sync"
+    ],
+    "sent_reply": "Hi Carlos, sync runs every 15 minutes rather than instantly \u2014 if it's been longer than that, disconnecting and reconnecting your calendar under Settings > Integrations forces a full re-sync. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-171",
+    "category": "Bug Reports",
+    "sub_intent": "ui_visual_glitch",
+    "customer_name": "Jordan Lee",
+    "customer_type": "Free",
+    "sentiment": "angry",
+    "priority": "medium",
+    "subject": "Sidebar overlapping content",
+    "incoming_email": "Subject: Sidebar overlapping content\n\nThe sidebar is overlapping the task cards, making some of them unreadable, since your last update.\n\n- Jordan",
+    "company_policy_context": "Cosmetic/visual bugs are logged with browser + OS + screenshot and triaged within 2 business days; no workaround is promised for purely visual issues since they don't block functionality, only a fix timeline.",
+    "expected_points": [
+      "asks for browser/OS/screenshot to log it",
+      "gives the 2-business-day triage timeline, not a fix promise"
+    ],
+    "sent_reply": "Hi Jordan, could you send your browser, OS, and a screenshot? I'll log it \u2014 visual bugs like this get triaged within 2 business days. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-172",
+    "category": "Bug Reports",
+    "sub_intent": "ui_visual_glitch",
+    "customer_name": "Noah Wang",
+    "customer_type": "Pro",
+    "sentiment": "angry",
+    "priority": "low",
+    "subject": "Visual bug on task board",
+    "incoming_email": "Subject: Visual bug on task board\n\nThe sidebar is overlapping the task cards, making some of them unreadable, since your last update.\n\n- Noah",
+    "company_policy_context": "Cosmetic/visual bugs are logged with browser + OS + screenshot and triaged within 2 business days; no workaround is promised for purely visual issues since they don't block functionality, only a fix timeline.",
+    "expected_points": [
+      "asks for browser/OS/screenshot to log it",
+      "gives the 2-business-day triage timeline, not a fix promise"
+    ],
+    "sent_reply": "Hi Noah, could you send your browser, OS, and a screenshot? I'll log it \u2014 visual bugs like this get triaged within 2 business days. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-173",
+    "category": "Bug Reports",
+    "sub_intent": "ui_visual_glitch",
+    "customer_name": "Elena Kim",
+    "customer_type": "Enterprise",
+    "sentiment": "neutral",
+    "priority": "high",
+    "subject": "Layout looks broken on my screen",
+    "incoming_email": "Subject: Layout looks broken on my screen\n\nThe sidebar is overlapping the task cards, making some of them unreadable, since your last update.\n\n- Elena",
+    "company_policy_context": "Cosmetic/visual bugs are logged with browser + OS + screenshot and triaged within 2 business days; no workaround is promised for purely visual issues since they don't block functionality, only a fix timeline.",
+    "expected_points": [
+      "asks for browser/OS/screenshot to log it",
+      "gives the 2-business-day triage timeline, not a fix promise"
+    ],
+    "sent_reply": "Hi Elena, could you send your browser, OS, and a screenshot? I'll log it \u2014 visual bugs like this get triaged within 2 business days. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-174",
+    "category": "Bug Reports",
+    "sub_intent": "ui_visual_glitch",
+    "customer_name": "Priya Kim",
+    "customer_type": "Free",
+    "sentiment": "frustrated",
+    "priority": "low",
+    "subject": "Sidebar overlapping content",
+    "incoming_email": "Subject: Sidebar overlapping content\n\nThe sidebar is overlapping the task cards, making some of them unreadable, since your last update.\n\n- Priya",
+    "company_policy_context": "Cosmetic/visual bugs are logged with browser + OS + screenshot and triaged within 2 business days; no workaround is promised for purely visual issues since they don't block functionality, only a fix timeline.",
+    "expected_points": [
+      "asks for browser/OS/screenshot to log it",
+      "gives the 2-business-day triage timeline, not a fix promise"
+    ],
+    "sent_reply": "Hi Priya, could you send your browser, OS, and a screenshot? I'll log it \u2014 visual bugs like this get triaged within 2 business days. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-175",
+    "category": "Bug Reports",
+    "sub_intent": "ui_visual_glitch",
+    "customer_name": "Elena Okafor",
+    "customer_type": "Free",
+    "sentiment": "positive",
+    "priority": "high",
+    "subject": "Visual bug on task board",
+    "incoming_email": "Subject: Visual bug on task board\n\nThe sidebar is overlapping the task cards, making some of them unreadable, since your last update.\n\n- Elena",
+    "company_policy_context": "Cosmetic/visual bugs are logged with browser + OS + screenshot and triaged within 2 business days; no workaround is promised for purely visual issues since they don't block functionality, only a fix timeline.",
+    "expected_points": [
+      "asks for browser/OS/screenshot to log it",
+      "gives the 2-business-day triage timeline, not a fix promise"
+    ],
+    "sent_reply": "Hi Elena, could you send your browser, OS, and a screenshot? I'll log it \u2014 visual bugs like this get triaged within 2 business days. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-176",
+    "category": "Bug Reports",
+    "sub_intent": "data_loss_bug",
+    "customer_name": "Alex Rossi",
+    "customer_type": "Enterprise",
+    "sentiment": "anxious",
+    "priority": "medium",
+    "subject": "My task descriptions got wiped",
+    "incoming_email": "Subject: My task descriptions got wiped\n\nAfter the app updated this morning, several of my task descriptions are now empty. This looks like real data loss.\n\n- Alex",
+    "company_policy_context": "Any reported data-loss bug is treated as P0: engineering is paged immediately, and the customer's workspace is restored from the most recent nightly backup (max 24 hours of data at risk) while the root cause is investigated.",
+    "expected_points": [
+      "confirms this is treated as P0/urgent, engineering paged immediately",
+      "explains restoration from nightly backup and the 24-hour risk window"
+    ],
+    "sent_reply": "Hi Alex, I've flagged this as P0 and paged engineering immediately. We'll restore your workspace from last night's backup \u2014 at most 24 hours of data is at risk. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-177",
+    "category": "Bug Reports",
+    "sub_intent": "data_loss_bug",
+    "customer_name": "Chen Lee",
+    "customer_type": "Free",
+    "sentiment": "angry",
+    "priority": "high",
+    "subject": "Lost data after an update",
+    "incoming_email": "Subject: Lost data after an update\n\nAfter the app updated this morning, several of my task descriptions are now empty. This looks like real data loss.\n\n- Chen",
+    "company_policy_context": "Any reported data-loss bug is treated as P0: engineering is paged immediately, and the customer's workspace is restored from the most recent nightly backup (max 24 hours of data at risk) while the root cause is investigated.",
+    "expected_points": [
+      "confirms this is treated as P0/urgent, engineering paged immediately",
+      "explains restoration from nightly backup and the 24-hour risk window"
+    ],
+    "sent_reply": "Hi Chen, I've flagged this as P0 and paged engineering immediately. We'll restore your workspace from last night's backup \u2014 at most 24 hours of data is at risk. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-178",
+    "category": "Bug Reports",
+    "sub_intent": "data_loss_bug",
+    "customer_name": "Ngozi Okafor",
+    "customer_type": "Pro",
+    "sentiment": "angry",
+    "priority": "low",
+    "subject": "Content disappeared from my tasks",
+    "incoming_email": "Subject: Content disappeared from my tasks\n\nAfter the app updated this morning, several of my task descriptions are now empty. This looks like real data loss.\n\n- Ngozi",
+    "company_policy_context": "Any reported data-loss bug is treated as P0: engineering is paged immediately, and the customer's workspace is restored from the most recent nightly backup (max 24 hours of data at risk) while the root cause is investigated.",
+    "expected_points": [
+      "confirms this is treated as P0/urgent, engineering paged immediately",
+      "explains restoration from nightly backup and the 24-hour risk window"
+    ],
+    "sent_reply": "Hi Ngozi, I've flagged this as P0 and paged engineering immediately. We'll restore your workspace from last night's backup \u2014 at most 24 hours of data is at risk. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-179",
+    "category": "Bug Reports",
+    "sub_intent": "data_loss_bug",
+    "customer_name": "Ravi Silva",
+    "customer_type": "Pro",
+    "sentiment": "angry",
+    "priority": "high",
+    "subject": "My task descriptions got wiped",
+    "incoming_email": "Subject: My task descriptions got wiped\n\nAfter the app updated this morning, several of my task descriptions are now empty. This looks like real data loss.\n\n- Ravi",
+    "company_policy_context": "Any reported data-loss bug is treated as P0: engineering is paged immediately, and the customer's workspace is restored from the most recent nightly backup (max 24 hours of data at risk) while the root cause is investigated.",
+    "expected_points": [
+      "confirms this is treated as P0/urgent, engineering paged immediately",
+      "explains restoration from nightly backup and the 24-hour risk window"
+    ],
+    "sent_reply": "Hi Ravi, I've flagged this as P0 and paged engineering immediately. We'll restore your workspace from last night's backup \u2014 at most 24 hours of data is at risk. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-180",
+    "category": "Bug Reports",
+    "sub_intent": "data_loss_bug",
+    "customer_name": "Omar Novak",
+    "customer_type": "Pro",
+    "sentiment": "positive",
+    "priority": "high",
+    "subject": "Lost data after an update",
+    "incoming_email": "Subject: Lost data after an update\n\nAfter the app updated this morning, several of my task descriptions are now empty. This looks like real data loss.\n\n- Omar",
+    "company_policy_context": "Any reported data-loss bug is treated as P0: engineering is paged immediately, and the customer's workspace is restored from the most recent nightly backup (max 24 hours of data at risk) while the root cause is investigated.",
+    "expected_points": [
+      "confirms this is treated as P0/urgent, engineering paged immediately",
+      "explains restoration from nightly backup and the 24-hour risk window"
+    ],
+    "sent_reply": "Hi Omar, I've flagged this as P0 and paged engineering immediately. We'll restore your workspace from last night's backup \u2014 at most 24 hours of data is at risk. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-181",
+    "category": "Feature Requests",
+    "sub_intent": "requesting_new_feature",
+    "customer_name": "Elena Haddad",
+    "customer_type": "Pro",
+    "sentiment": "frustrated",
+    "priority": "low",
+    "subject": "Would love a dark mode option",
+    "incoming_email": "Subject: Would love a dark mode option\n\nIs there any plan to add recurring tasks as a feature? It would save our team a lot of manual work.\n\n- Elena",
+    "company_policy_context": "All feature requests are logged in the public roadmap board and voted on by customers; product reviews the top-voted items quarterly, but no specific feature is ever promised a ship date in a support reply.",
+    "expected_points": [
+      "explains requests go on the public roadmap board for voting",
+      "avoids promising a specific ship date"
+    ],
+    "sent_reply": "Hi Elena, I've logged this on our public roadmap board where customers can vote \u2014 product reviews top items quarterly. I can't promise a ship date, but I'll make sure it's tracked. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-182",
+    "category": "Feature Requests",
+    "sub_intent": "requesting_new_feature",
+    "customer_name": "Liam Haddad",
+    "customer_type": "Enterprise",
+    "sentiment": "anxious",
+    "priority": "medium",
+    "subject": "Feature request: recurring tasks",
+    "incoming_email": "Subject: Feature request: recurring tasks\n\nIs there any plan to add recurring tasks as a feature? It would save our team a lot of manual work.\n\n- Liam",
+    "company_policy_context": "All feature requests are logged in the public roadmap board and voted on by customers; product reviews the top-voted items quarterly, but no specific feature is ever promised a ship date in a support reply.",
+    "expected_points": [
+      "explains requests go on the public roadmap board for voting",
+      "avoids promising a specific ship date"
+    ],
+    "sent_reply": "Hi Liam, I've logged this on our public roadmap board where customers can vote \u2014 product reviews top items quarterly. I can't promise a ship date, but I'll make sure it's tracked. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-183",
+    "category": "Feature Requests",
+    "sub_intent": "requesting_new_feature",
+    "customer_name": "Jordan Petrov",
+    "customer_type": "Pro",
+    "sentiment": "angry",
+    "priority": "medium",
+    "subject": "Any plans for a mobile app",
+    "incoming_email": "Subject: Any plans for a mobile app\n\nIs there any plan to add recurring tasks as a feature? It would save our team a lot of manual work.\n\n- Jordan",
+    "company_policy_context": "All feature requests are logged in the public roadmap board and voted on by customers; product reviews the top-voted items quarterly, but no specific feature is ever promised a ship date in a support reply.",
+    "expected_points": [
+      "explains requests go on the public roadmap board for voting",
+      "avoids promising a specific ship date"
+    ],
+    "sent_reply": "Hi Jordan, I've logged this on our public roadmap board where customers can vote \u2014 product reviews top items quarterly. I can't promise a ship date, but I'll make sure it's tracked. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-184",
+    "category": "Feature Requests",
+    "sub_intent": "requesting_new_feature",
+    "customer_name": "Ngozi Byrne",
+    "customer_type": "Free",
+    "sentiment": "anxious",
+    "priority": "medium",
+    "subject": "Would love a dark mode option",
+    "incoming_email": "Subject: Would love a dark mode option\n\nIs there any plan to add recurring tasks as a feature? It would save our team a lot of manual work.\n\n- Ngozi",
+    "company_policy_context": "All feature requests are logged in the public roadmap board and voted on by customers; product reviews the top-voted items quarterly, but no specific feature is ever promised a ship date in a support reply.",
+    "expected_points": [
+      "explains requests go on the public roadmap board for voting",
+      "avoids promising a specific ship date"
+    ],
+    "sent_reply": "Hi Ngozi, I've logged this on our public roadmap board where customers can vote \u2014 product reviews top items quarterly. I can't promise a ship date, but I'll make sure it's tracked. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-185",
+    "category": "Feature Requests",
+    "sub_intent": "requesting_new_feature",
+    "customer_name": "Sofia Ahmed",
+    "customer_type": "Free",
+    "sentiment": "neutral",
+    "priority": "medium",
+    "subject": "Feature request: recurring tasks",
+    "incoming_email": "Subject: Feature request: recurring tasks\n\nIs there any plan to add recurring tasks as a feature? It would save our team a lot of manual work.\n\n- Sofia",
+    "company_policy_context": "All feature requests are logged in the public roadmap board and voted on by customers; product reviews the top-voted items quarterly, but no specific feature is ever promised a ship date in a support reply.",
+    "expected_points": [
+      "explains requests go on the public roadmap board for voting",
+      "avoids promising a specific ship date"
+    ],
+    "sent_reply": "Hi Sofia, I've logged this on our public roadmap board where customers can vote \u2014 product reviews top items quarterly. I can't promise a ship date, but I'll make sure it's tracked. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-186",
+    "category": "Feature Requests",
+    "sub_intent": "requesting_existing_feature_visibility",
+    "customer_name": "Fatima Diaz",
+    "customer_type": "Pro",
+    "sentiment": "anxious",
+    "priority": "high",
+    "subject": "Does Nimbus Cloud support subtasks",
+    "incoming_email": "Subject: Does Nimbus Cloud support subtasks\n\nIs there currently a way to bulk-edit multiple tasks at once? I couldn't find it in the UI.\n\n- Fatima",
+    "company_policy_context": "Some requested capabilities already exist but are not prominently surfaced in the UI (e.g. bulk-edit is available via multi-select + right-click); support should point to the existing feature and its exact location before treating it as a gap.",
+    "expected_points": [
+      "confirms whether the feature already exists",
+      "gives the exact UI location to find it"
+    ],
+    "sent_reply": "Hi Fatima, good news \u2014 bulk-edit already exists: select multiple tasks then right-click for the option. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-187",
+    "category": "Feature Requests",
+    "sub_intent": "requesting_existing_feature_visibility",
+    "customer_name": "Ravi Tanaka",
+    "customer_type": "Enterprise",
+    "sentiment": "anxious",
+    "priority": "medium",
+    "subject": "Can you filter tasks by multiple tags",
+    "incoming_email": "Subject: Can you filter tasks by multiple tags\n\nIs there currently a way to bulk-edit multiple tasks at once? I couldn't find it in the UI.\n\n- Ravi",
+    "company_policy_context": "Some requested capabilities already exist but are not prominently surfaced in the UI (e.g. bulk-edit is available via multi-select + right-click); support should point to the existing feature and its exact location before treating it as a gap.",
+    "expected_points": [
+      "confirms whether the feature already exists",
+      "gives the exact UI location to find it"
+    ],
+    "sent_reply": "Hi Ravi, good news \u2014 bulk-edit already exists: select multiple tasks then right-click for the option. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-188",
+    "category": "Feature Requests",
+    "sub_intent": "requesting_existing_feature_visibility",
+    "customer_name": "Aisha Byrne",
+    "customer_type": "Free",
+    "sentiment": "positive",
+    "priority": "high",
+    "subject": "Is there a way to bulk-edit tasks",
+    "incoming_email": "Subject: Is there a way to bulk-edit tasks\n\nIs there currently a way to bulk-edit multiple tasks at once? I couldn't find it in the UI.\n\n- Aisha",
+    "company_policy_context": "Some requested capabilities already exist but are not prominently surfaced in the UI (e.g. bulk-edit is available via multi-select + right-click); support should point to the existing feature and its exact location before treating it as a gap.",
+    "expected_points": [
+      "confirms whether the feature already exists",
+      "gives the exact UI location to find it"
+    ],
+    "sent_reply": "Hi Aisha, good news \u2014 bulk-edit already exists: select multiple tasks then right-click for the option. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-189",
+    "category": "Feature Requests",
+    "sub_intent": "requesting_existing_feature_visibility",
+    "customer_name": "Maria Wang",
+    "customer_type": "Enterprise",
+    "sentiment": "positive",
+    "priority": "high",
+    "subject": "Does Nimbus Cloud support subtasks",
+    "incoming_email": "Subject: Does Nimbus Cloud support subtasks\n\nIs there currently a way to bulk-edit multiple tasks at once? I couldn't find it in the UI.\n\n- Maria",
+    "company_policy_context": "Some requested capabilities already exist but are not prominently surfaced in the UI (e.g. bulk-edit is available via multi-select + right-click); support should point to the existing feature and its exact location before treating it as a gap.",
+    "expected_points": [
+      "confirms whether the feature already exists",
+      "gives the exact UI location to find it"
+    ],
+    "sent_reply": "Hi Maria, good news \u2014 bulk-edit already exists: select multiple tasks then right-click for the option. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-190",
+    "category": "Feature Requests",
+    "sub_intent": "requesting_existing_feature_visibility",
+    "customer_name": "Aisha Okafor",
+    "customer_type": "Pro",
+    "sentiment": "neutral",
+    "priority": "high",
+    "subject": "Can you filter tasks by multiple tags",
+    "incoming_email": "Subject: Can you filter tasks by multiple tags\n\nIs there currently a way to bulk-edit multiple tasks at once? I couldn't find it in the UI.\n\n- Aisha",
+    "company_policy_context": "Some requested capabilities already exist but are not prominently surfaced in the UI (e.g. bulk-edit is available via multi-select + right-click); support should point to the existing feature and its exact location before treating it as a gap.",
+    "expected_points": [
+      "confirms whether the feature already exists",
+      "gives the exact UI location to find it"
+    ],
+    "sent_reply": "Hi Aisha, good news \u2014 bulk-edit already exists: select multiple tasks then right-click for the option. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-191",
+    "category": "Sales",
+    "sub_intent": "enterprise_pricing_inquiry",
+    "customer_name": "Sofia Novak",
+    "customer_type": "Enterprise",
+    "sentiment": "frustrated",
+    "priority": "high",
+    "subject": "Pricing for 200+ seats",
+    "incoming_email": "Subject: Pricing for 200+ seats\n\nWe're evaluating Nimbus Cloud for about 200 users. Can you share Enterprise pricing or connect me with sales?\n\n- Sofia",
+    "company_policy_context": "Deals above 50 seats are routed to the sales team for custom volume pricing (not published rates); support's job is to collect seat count + timeline and hand off to sales within 1 business day, not to quote a number.",
+    "expected_points": [
+      "explains this is routed to sales for custom pricing, not a published rate",
+      "commits to a 1-business-day handoff"
+    ],
+    "sent_reply": "Hi Sofia, at that seat count our sales team handles custom pricing directly \u2014 I've passed along your seat count and they'll follow up within 1 business day. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-192",
+    "category": "Sales",
+    "sub_intent": "enterprise_pricing_inquiry",
+    "customer_name": "Elena Okafor",
+    "customer_type": "Pro",
+    "sentiment": "angry",
+    "priority": "low",
+    "subject": "Enterprise plan quote request",
+    "incoming_email": "Subject: Enterprise plan quote request\n\nWe're evaluating Nimbus Cloud for about 200 users. Can you share Enterprise pricing or connect me with sales?\n\n- Elena",
+    "company_policy_context": "Deals above 50 seats are routed to the sales team for custom volume pricing (not published rates); support's job is to collect seat count + timeline and hand off to sales within 1 business day, not to quote a number.",
+    "expected_points": [
+      "explains this is routed to sales for custom pricing, not a published rate",
+      "commits to a 1-business-day handoff"
+    ],
+    "sent_reply": "Hi Elena, at that seat count our sales team handles custom pricing directly \u2014 I've passed along your seat count and they'll follow up within 1 business day. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-193",
+    "category": "Sales",
+    "sub_intent": "enterprise_pricing_inquiry",
+    "customer_name": "Priya Byrne",
+    "customer_type": "Pro",
+    "sentiment": "neutral",
+    "priority": "high",
+    "subject": "Need volume pricing info",
+    "incoming_email": "Subject: Need volume pricing info\n\nWe're evaluating Nimbus Cloud for about 200 users. Can you share Enterprise pricing or connect me with sales?\n\n- Priya",
+    "company_policy_context": "Deals above 50 seats are routed to the sales team for custom volume pricing (not published rates); support's job is to collect seat count + timeline and hand off to sales within 1 business day, not to quote a number.",
+    "expected_points": [
+      "explains this is routed to sales for custom pricing, not a published rate",
+      "commits to a 1-business-day handoff"
+    ],
+    "sent_reply": "Hi Priya, at that seat count our sales team handles custom pricing directly \u2014 I've passed along your seat count and they'll follow up within 1 business day. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-194",
+    "category": "Sales",
+    "sub_intent": "enterprise_pricing_inquiry",
+    "customer_name": "Priya Novak",
+    "customer_type": "Free",
+    "sentiment": "neutral",
+    "priority": "high",
+    "subject": "Pricing for 200+ seats",
+    "incoming_email": "Subject: Pricing for 200+ seats\n\nWe're evaluating Nimbus Cloud for about 200 users. Can you share Enterprise pricing or connect me with sales?\n\n- Priya",
+    "company_policy_context": "Deals above 50 seats are routed to the sales team for custom volume pricing (not published rates); support's job is to collect seat count + timeline and hand off to sales within 1 business day, not to quote a number.",
+    "expected_points": [
+      "explains this is routed to sales for custom pricing, not a published rate",
+      "commits to a 1-business-day handoff"
+    ],
+    "sent_reply": "Hi Priya, at that seat count our sales team handles custom pricing directly \u2014 I've passed along your seat count and they'll follow up within 1 business day. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-195",
+    "category": "Sales",
+    "sub_intent": "enterprise_pricing_inquiry",
+    "customer_name": "Grace Ahmed",
+    "customer_type": "Enterprise",
+    "sentiment": "anxious",
+    "priority": "medium",
+    "subject": "Enterprise plan quote request",
+    "incoming_email": "Subject: Enterprise plan quote request\n\nWe're evaluating Nimbus Cloud for about 200 users. Can you share Enterprise pricing or connect me with sales?\n\n- Grace",
+    "company_policy_context": "Deals above 50 seats are routed to the sales team for custom volume pricing (not published rates); support's job is to collect seat count + timeline and hand off to sales within 1 business day, not to quote a number.",
+    "expected_points": [
+      "explains this is routed to sales for custom pricing, not a published rate",
+      "commits to a 1-business-day handoff"
+    ],
+    "sent_reply": "Hi Grace, at that seat count our sales team handles custom pricing directly \u2014 I've passed along your seat count and they'll follow up within 1 business day. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-196",
+    "category": "Sales",
+    "sub_intent": "trial_extension_request",
+    "customer_name": "Ethan Shah",
+    "customer_type": "Free",
+    "sentiment": "angry",
+    "priority": "high",
+    "subject": "Can I get a trial extension",
+    "incoming_email": "Subject: Can I get a trial extension\n\nOur 14-day trial ends tomorrow but our team hasn't finished evaluating yet. Can we get an extension?\n\n- Ethan",
+    "company_policy_context": "A one-time 14-day trial extension is granted automatically on request, no approval needed, as long as the account hasn't already received one; a second extension requires sales approval.",
+    "expected_points": [
+      "grants the extension without requiring approval, if first request",
+      "notes a second extension needs sales approval"
+    ],
+    "sent_reply": "Hi Ethan, happy to extend your trial another 14 days, no approval needed on a first request. Just flagging a second extension would need sales sign-off. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-197",
+    "category": "Sales",
+    "sub_intent": "trial_extension_request",
+    "customer_name": "Sam Rossi",
+    "customer_type": "Free",
+    "sentiment": "anxious",
+    "priority": "medium",
+    "subject": "Need more time on my free trial",
+    "incoming_email": "Subject: Need more time on my free trial\n\nOur 14-day trial ends tomorrow but our team hasn't finished evaluating yet. Can we get an extension?\n\n- Sam",
+    "company_policy_context": "A one-time 14-day trial extension is granted automatically on request, no approval needed, as long as the account hasn't already received one; a second extension requires sales approval.",
+    "expected_points": [
+      "grants the extension without requiring approval, if first request",
+      "notes a second extension needs sales approval"
+    ],
+    "sent_reply": "Hi Sam, happy to extend your trial another 14 days, no approval needed on a first request. Just flagging a second extension would need sales sign-off. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-198",
+    "category": "Sales",
+    "sub_intent": "trial_extension_request",
+    "customer_name": "Ngozi Petrov",
+    "customer_type": "Pro",
+    "sentiment": "anxious",
+    "priority": "low",
+    "subject": "Trial ending before we finish evaluating",
+    "incoming_email": "Subject: Trial ending before we finish evaluating\n\nOur 14-day trial ends tomorrow but our team hasn't finished evaluating yet. Can we get an extension?\n\n- Ngozi",
+    "company_policy_context": "A one-time 14-day trial extension is granted automatically on request, no approval needed, as long as the account hasn't already received one; a second extension requires sales approval.",
+    "expected_points": [
+      "grants the extension without requiring approval, if first request",
+      "notes a second extension needs sales approval"
+    ],
+    "sent_reply": "Hi Ngozi, happy to extend your trial another 14 days, no approval needed on a first request. Just flagging a second extension would need sales sign-off. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-199",
+    "category": "Sales",
+    "sub_intent": "trial_extension_request",
+    "customer_name": "Fatima Byrne",
+    "customer_type": "Free",
+    "sentiment": "positive",
+    "priority": "low",
+    "subject": "Can I get a trial extension",
+    "incoming_email": "Subject: Can I get a trial extension\n\nOur 14-day trial ends tomorrow but our team hasn't finished evaluating yet. Can we get an extension?\n\n- Fatima",
+    "company_policy_context": "A one-time 14-day trial extension is granted automatically on request, no approval needed, as long as the account hasn't already received one; a second extension requires sales approval.",
+    "expected_points": [
+      "grants the extension without requiring approval, if first request",
+      "notes a second extension needs sales approval"
+    ],
+    "sent_reply": "Hi Fatima, happy to extend your trial another 14 days, no approval needed on a first request. Just flagging a second extension would need sales sign-off. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-200",
+    "category": "Sales",
+    "sub_intent": "trial_extension_request",
+    "customer_name": "Tunde Byrne",
+    "customer_type": "Enterprise",
+    "sentiment": "positive",
+    "priority": "medium",
+    "subject": "Need more time on my free trial",
+    "incoming_email": "Subject: Need more time on my free trial\n\nOur 14-day trial ends tomorrow but our team hasn't finished evaluating yet. Can we get an extension?\n\n- Tunde",
+    "company_policy_context": "A one-time 14-day trial extension is granted automatically on request, no approval needed, as long as the account hasn't already received one; a second extension requires sales approval.",
+    "expected_points": [
+      "grants the extension without requiring approval, if first request",
+      "notes a second extension needs sales approval"
+    ],
+    "sent_reply": "Hi Tunde, happy to extend your trial another 14 days, no approval needed on a first request. Just flagging a second extension would need sales sign-off. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-201",
+    "category": "Onboarding",
+    "sub_intent": "import_data_from_competitor",
+    "customer_name": "Omar Okafor",
+    "customer_type": "Enterprise",
+    "sentiment": "positive",
+    "priority": "medium",
+    "subject": "How do I import from Asana",
+    "incoming_email": "Subject: How do I import from Asana\n\nWe're switching from Asana and have about 300 tasks. What's the best way to import them into Nimbus Cloud?\n\n- Omar",
+    "company_policy_context": "Imports from Asana, Trello, and Monday.com are supported via a CSV template (Settings > Import) for up to 5,000 rows; above that, the onboarding team runs a one-time assisted migration at no extra cost on Pro/Enterprise plans.",
+    "expected_points": [
+      "mentions the CSV template import path",
+      "offers assisted migration above 5,000 rows at no extra cost"
+    ],
+    "sent_reply": "Hi Omar, for 300 tasks the CSV template under Settings > Import will work great. If you ever go above 5,000 rows, our onboarding team does an assisted migration at no extra cost. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-202",
+    "category": "Onboarding",
+    "sub_intent": "import_data_from_competitor",
+    "customer_name": "Omar Lee",
+    "customer_type": "Pro",
+    "sentiment": "neutral",
+    "priority": "low",
+    "subject": "Migrating data from Trello",
+    "incoming_email": "Subject: Migrating data from Trello\n\nWe're switching from Asana and have about 300 tasks. What's the best way to import them into Nimbus Cloud?\n\n- Omar",
+    "company_policy_context": "Imports from Asana, Trello, and Monday.com are supported via a CSV template (Settings > Import) for up to 5,000 rows; above that, the onboarding team runs a one-time assisted migration at no extra cost on Pro/Enterprise plans.",
+    "expected_points": [
+      "mentions the CSV template import path",
+      "offers assisted migration above 5,000 rows at no extra cost"
+    ],
+    "sent_reply": "Hi Omar, for 300 tasks the CSV template under Settings > Import will work great. If you ever go above 5,000 rows, our onboarding team does an assisted migration at no extra cost. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-203",
+    "category": "Onboarding",
+    "sub_intent": "import_data_from_competitor",
+    "customer_name": "Fatima Kim",
+    "customer_type": "Free",
+    "sentiment": "anxious",
+    "priority": "high",
+    "subject": "Bringing over our existing project data",
+    "incoming_email": "Subject: Bringing over our existing project data\n\nWe're switching from Asana and have about 300 tasks. What's the best way to import them into Nimbus Cloud?\n\n- Fatima",
+    "company_policy_context": "Imports from Asana, Trello, and Monday.com are supported via a CSV template (Settings > Import) for up to 5,000 rows; above that, the onboarding team runs a one-time assisted migration at no extra cost on Pro/Enterprise plans.",
+    "expected_points": [
+      "mentions the CSV template import path",
+      "offers assisted migration above 5,000 rows at no extra cost"
+    ],
+    "sent_reply": "Hi Fatima, for 300 tasks the CSV template under Settings > Import will work great. If you ever go above 5,000 rows, our onboarding team does an assisted migration at no extra cost. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-204",
+    "category": "Onboarding",
+    "sub_intent": "import_data_from_competitor",
+    "customer_name": "Omar Byrne",
+    "customer_type": "Free",
+    "sentiment": "anxious",
+    "priority": "medium",
+    "subject": "How do I import from Asana",
+    "incoming_email": "Subject: How do I import from Asana\n\nWe're switching from Asana and have about 300 tasks. What's the best way to import them into Nimbus Cloud?\n\n- Omar",
+    "company_policy_context": "Imports from Asana, Trello, and Monday.com are supported via a CSV template (Settings > Import) for up to 5,000 rows; above that, the onboarding team runs a one-time assisted migration at no extra cost on Pro/Enterprise plans.",
+    "expected_points": [
+      "mentions the CSV template import path",
+      "offers assisted migration above 5,000 rows at no extra cost"
+    ],
+    "sent_reply": "Hi Omar, for 300 tasks the CSV template under Settings > Import will work great. If you ever go above 5,000 rows, our onboarding team does an assisted migration at no extra cost. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-205",
+    "category": "Onboarding",
+    "sub_intent": "import_data_from_competitor",
+    "customer_name": "Grace Silva",
+    "customer_type": "Pro",
+    "sentiment": "anxious",
+    "priority": "medium",
+    "subject": "Migrating data from Trello",
+    "incoming_email": "Subject: Migrating data from Trello\n\nWe're switching from Asana and have about 300 tasks. What's the best way to import them into Nimbus Cloud?\n\n- Grace",
+    "company_policy_context": "Imports from Asana, Trello, and Monday.com are supported via a CSV template (Settings > Import) for up to 5,000 rows; above that, the onboarding team runs a one-time assisted migration at no extra cost on Pro/Enterprise plans.",
+    "expected_points": [
+      "mentions the CSV template import path",
+      "offers assisted migration above 5,000 rows at no extra cost"
+    ],
+    "sent_reply": "Hi Grace, for 300 tasks the CSV template under Settings > Import will work great. If you ever go above 5,000 rows, our onboarding team does an assisted migration at no extra cost. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-206",
+    "category": "Onboarding",
+    "sub_intent": "team_invite_not_working",
+    "customer_name": "Carlos Shah",
+    "customer_type": "Free",
+    "sentiment": "anxious",
+    "priority": "high",
+    "subject": "Teammates aren't getting invite emails",
+    "incoming_email": "Subject: Teammates aren't getting invite emails\n\nI invited 5 teammates 3 days ago and none of them received the invite email.\n\n- Carlos",
+    "company_policy_context": "Invite links expire after 7 days; if teammates haven't accepted within that window, the fix is resending (not re-creating) the invite from the Members page, which issues a fresh 7-day link without needing the invitee to do anything different.",
+    "expected_points": [
+      "explains the 7-day invite expiry",
+      "gives the resend (not re-create) fix from the Members page"
+    ],
+    "sent_reply": "Hi Carlos, invite links expire after 7 days \u2014 since it's been a while, just hit resend (not re-invite) on the Members page for a fresh link. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-207",
+    "category": "Onboarding",
+    "sub_intent": "team_invite_not_working",
+    "customer_name": "Jordan Haddad",
+    "customer_type": "Enterprise",
+    "sentiment": "anxious",
+    "priority": "high",
+    "subject": "Invite link expired",
+    "incoming_email": "Subject: Invite link expired\n\nI invited 5 teammates 3 days ago and none of them received the invite email.\n\n- Jordan",
+    "company_policy_context": "Invite links expire after 7 days; if teammates haven't accepted within that window, the fix is resending (not re-creating) the invite from the Members page, which issues a fresh 7-day link without needing the invitee to do anything different.",
+    "expected_points": [
+      "explains the 7-day invite expiry",
+      "gives the resend (not re-create) fix from the Members page"
+    ],
+    "sent_reply": "Hi Jordan, invite links expire after 7 days \u2014 since it's been a while, just hit resend (not re-invite) on the Members page for a fresh link. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-208",
+    "category": "Onboarding",
+    "sub_intent": "team_invite_not_working",
+    "customer_name": "Omar Shah",
+    "customer_type": "Pro",
+    "sentiment": "anxious",
+    "priority": "low",
+    "subject": "Can't get my team set up",
+    "incoming_email": "Subject: Can't get my team set up\n\nI invited 5 teammates 8 days ago and none of them received the invite email.\n\n- Omar",
+    "company_policy_context": "Invite links expire after 7 days; if teammates haven't accepted within that window, the fix is resending (not re-creating) the invite from the Members page, which issues a fresh 7-day link without needing the invitee to do anything different.",
+    "expected_points": [
+      "explains the 7-day invite expiry",
+      "gives the resend (not re-create) fix from the Members page"
+    ],
+    "sent_reply": "Hi Omar, invite links expire after 7 days \u2014 since it's been a while, just hit resend (not re-invite) on the Members page for a fresh link. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-209",
+    "category": "Onboarding",
+    "sub_intent": "team_invite_not_working",
+    "customer_name": "Jordan Ahmed",
+    "customer_type": "Enterprise",
+    "sentiment": "anxious",
+    "priority": "low",
+    "subject": "Teammates aren't getting invite emails",
+    "incoming_email": "Subject: Teammates aren't getting invite emails\n\nI invited 5 teammates 5 days ago and none of them received the invite email.\n\n- Jordan",
+    "company_policy_context": "Invite links expire after 7 days; if teammates haven't accepted within that window, the fix is resending (not re-creating) the invite from the Members page, which issues a fresh 7-day link without needing the invitee to do anything different.",
+    "expected_points": [
+      "explains the 7-day invite expiry",
+      "gives the resend (not re-create) fix from the Members page"
+    ],
+    "sent_reply": "Hi Jordan, invite links expire after 7 days \u2014 since it's been a while, just hit resend (not re-invite) on the Members page for a fresh link. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-210",
+    "category": "Onboarding",
+    "sub_intent": "team_invite_not_working",
+    "customer_name": "Fatima Okafor",
+    "customer_type": "Enterprise",
+    "sentiment": "angry",
+    "priority": "high",
+    "subject": "Invite link expired",
+    "incoming_email": "Subject: Invite link expired\n\nI invited 5 teammates 3 days ago and none of them received the invite email.\n\n- Fatima",
+    "company_policy_context": "Invite links expire after 7 days; if teammates haven't accepted within that window, the fix is resending (not re-creating) the invite from the Members page, which issues a fresh 7-day link without needing the invitee to do anything different.",
+    "expected_points": [
+      "explains the 7-day invite expiry",
+      "gives the resend (not re-create) fix from the Members page"
+    ],
+    "sent_reply": "Hi Fatima, invite links expire after 7 days \u2014 since it's been a while, just hit resend (not re-invite) on the Members page for a fresh link. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-211",
+    "category": "Refunds",
+    "sub_intent": "refund_outside_window",
+    "customer_name": "Liam Murphy",
+    "customer_type": "Free",
+    "sentiment": "anxious",
+    "priority": "low",
+    "subject": "Requesting a refund, past the 14 days",
+    "incoming_email": "Subject: Requesting a refund, past the 14 days\n\nI'd like a refund for this billing cycle, though I know it's past your normal 14-day window. My situation: budget got cut this quarter.\n\n- Liam",
+    "company_policy_context": "Refunds outside the standard 14-day window require a manager exception; while that's reviewed, support can offer account credit equal to the requested amount as an immediate alternative, which does not require approval.",
+    "expected_points": [
+      "explains the manager-exception process for the timing",
+      "offers account credit as an immediate, no-approval alternative"
+    ],
+    "sent_reply": "Hi Liam, that's outside our standard window so it needs a manager exception \u2014 while that's reviewed, I can offer account credit for the amount right away, no approval needed. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-212",
+    "category": "Refunds",
+    "sub_intent": "refund_outside_window",
+    "customer_name": "Ngozi Novak",
+    "customer_type": "Enterprise",
+    "sentiment": "angry",
+    "priority": "low",
+    "subject": "Refund for a plan I no longer use",
+    "incoming_email": "Subject: Refund for a plan I no longer use\n\nI'd like a refund for this billing cycle, though I know it's past your normal 14-day window. My situation: double subscription by mistake.\n\n- Ngozi",
+    "company_policy_context": "Refunds outside the standard 14-day window require a manager exception; while that's reviewed, support can offer account credit equal to the requested amount as an immediate alternative, which does not require approval.",
+    "expected_points": [
+      "explains the manager-exception process for the timing",
+      "offers account credit as an immediate, no-approval alternative"
+    ],
+    "sent_reply": "Hi Ngozi, that's outside our standard window so it needs a manager exception \u2014 while that's reviewed, I can offer account credit for the amount right away, no approval needed. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-213",
+    "category": "Refunds",
+    "sub_intent": "refund_outside_window",
+    "customer_name": "Aisha Khan",
+    "customer_type": "Pro",
+    "sentiment": "positive",
+    "priority": "medium",
+    "subject": "Can I get money back after 14 days",
+    "incoming_email": "Subject: Can I get money back after 14 days\n\nI'd like a refund for this billing cycle, though I know it's past your normal 14-day window. My situation: billing mix-up on our end.\n\n- Aisha",
+    "company_policy_context": "Refunds outside the standard 14-day window require a manager exception; while that's reviewed, support can offer account credit equal to the requested amount as an immediate alternative, which does not require approval.",
+    "expected_points": [
+      "explains the manager-exception process for the timing",
+      "offers account credit as an immediate, no-approval alternative"
+    ],
+    "sent_reply": "Hi Aisha, that's outside our standard window so it needs a manager exception \u2014 while that's reviewed, I can offer account credit for the amount right away, no approval needed. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-214",
+    "category": "Refunds",
+    "sub_intent": "refund_outside_window",
+    "customer_name": "Yuki Silva",
+    "customer_type": "Pro",
+    "sentiment": "frustrated",
+    "priority": "high",
+    "subject": "Requesting a refund, past the 14 days",
+    "incoming_email": "Subject: Requesting a refund, past the 14 days\n\nI'd like a refund for this billing cycle, though I know it's past your normal 14-day window. My situation: double subscription by mistake.\n\n- Yuki",
+    "company_policy_context": "Refunds outside the standard 14-day window require a manager exception; while that's reviewed, support can offer account credit equal to the requested amount as an immediate alternative, which does not require approval.",
+    "expected_points": [
+      "explains the manager-exception process for the timing",
+      "offers account credit as an immediate, no-approval alternative"
+    ],
+    "sent_reply": "Hi Yuki, that's outside our standard window so it needs a manager exception \u2014 while that's reviewed, I can offer account credit for the amount right away, no approval needed. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-215",
+    "category": "Refunds",
+    "sub_intent": "refund_outside_window",
+    "customer_name": "Fatima Diaz",
+    "customer_type": "Pro",
+    "sentiment": "anxious",
+    "priority": "high",
+    "subject": "Refund for a plan I no longer use",
+    "incoming_email": "Subject: Refund for a plan I no longer use\n\nI'd like a refund for this billing cycle, though I know it's past your normal 14-day window. My situation: billing mix-up on our end.\n\n- Fatima",
+    "company_policy_context": "Refunds outside the standard 14-day window require a manager exception; while that's reviewed, support can offer account credit equal to the requested amount as an immediate alternative, which does not require approval.",
+    "expected_points": [
+      "explains the manager-exception process for the timing",
+      "offers account credit as an immediate, no-approval alternative"
+    ],
+    "sent_reply": "Hi Fatima, that's outside our standard window so it needs a manager exception \u2014 while that's reviewed, I can offer account credit for the amount right away, no approval needed. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-216",
+    "category": "Refunds",
+    "sub_intent": "refund_for_service_outage",
+    "customer_name": "Carlos Diaz",
+    "customer_type": "Pro",
+    "sentiment": "neutral",
+    "priority": "low",
+    "subject": "Refund due to the outage last week",
+    "incoming_email": "Subject: Refund due to the outage last week\n\nYour service was down for several hours during the outage on 45 days ago and it affected our team's deadlines. Can we get a refund for that time?\n\n- Carlos",
+    "company_policy_context": "For any outage exceeding the published 99.9% uptime SLA, affected customers receive an automatic prorated credit for the downtime \u2014 no request or manager approval needed, applied to the next invoice automatically.",
+    "expected_points": [
+      "confirms this is automatic per the uptime SLA, not something to request",
+      "explains the prorated credit is applied to the next invoice"
+    ],
+    "sent_reply": "Hi Carlos, that outage did breach our uptime SLA, so a prorated credit is applied automatically to your next invoice \u2014 no request needed on your end. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-217",
+    "category": "Refunds",
+    "sub_intent": "refund_for_service_outage",
+    "customer_name": "Ravi Silva",
+    "customer_type": "Enterprise",
+    "sentiment": "anxious",
+    "priority": "low",
+    "subject": "Service was down, want a refund",
+    "incoming_email": "Subject: Service was down, want a refund\n\nYour service was down for several hours during the outage on 45 days ago and it affected our team's deadlines. Can we get a refund for that time?\n\n- Ravi",
+    "company_policy_context": "For any outage exceeding the published 99.9% uptime SLA, affected customers receive an automatic prorated credit for the downtime \u2014 no request or manager approval needed, applied to the next invoice automatically.",
+    "expected_points": [
+      "confirms this is automatic per the uptime SLA, not something to request",
+      "explains the prorated credit is applied to the next invoice"
+    ],
+    "sent_reply": "Hi Ravi, that outage did breach our uptime SLA, so a prorated credit is applied automatically to your next invoice \u2014 no request needed on your end. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-218",
+    "category": "Refunds",
+    "sub_intent": "refund_for_service_outage",
+    "customer_name": "Tunde Murphy",
+    "customer_type": "Pro",
+    "sentiment": "positive",
+    "priority": "high",
+    "subject": "Downtime affected our team, refund request",
+    "incoming_email": "Subject: Downtime affected our team, refund request\n\nYour service was down for several hours during the outage on 5 days ago and it affected our team's deadlines. Can we get a refund for that time?\n\n- Tunde",
+    "company_policy_context": "For any outage exceeding the published 99.9% uptime SLA, affected customers receive an automatic prorated credit for the downtime \u2014 no request or manager approval needed, applied to the next invoice automatically.",
+    "expected_points": [
+      "confirms this is automatic per the uptime SLA, not something to request",
+      "explains the prorated credit is applied to the next invoice"
+    ],
+    "sent_reply": "Hi Tunde, that outage did breach our uptime SLA, so a prorated credit is applied automatically to your next invoice \u2014 no request needed on your end. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-219",
+    "category": "Refunds",
+    "sub_intent": "refund_for_service_outage",
+    "customer_name": "Carlos Lee",
+    "customer_type": "Pro",
+    "sentiment": "anxious",
+    "priority": "high",
+    "subject": "Refund due to the outage last week",
+    "incoming_email": "Subject: Refund due to the outage last week\n\nYour service was down for several hours during the outage on 45 days ago and it affected our team's deadlines. Can we get a refund for that time?\n\n- Carlos",
+    "company_policy_context": "For any outage exceeding the published 99.9% uptime SLA, affected customers receive an automatic prorated credit for the downtime \u2014 no request or manager approval needed, applied to the next invoice automatically.",
+    "expected_points": [
+      "confirms this is automatic per the uptime SLA, not something to request",
+      "explains the prorated credit is applied to the next invoice"
+    ],
+    "sent_reply": "Hi Carlos, that outage did breach our uptime SLA, so a prorated credit is applied automatically to your next invoice \u2014 no request needed on your end. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-220",
+    "category": "Refunds",
+    "sub_intent": "refund_for_service_outage",
+    "customer_name": "Priya Lee",
+    "customer_type": "Enterprise",
+    "sentiment": "neutral",
+    "priority": "medium",
+    "subject": "Service was down, want a refund",
+    "incoming_email": "Subject: Service was down, want a refund\n\nYour service was down for several hours during the outage on 30 days ago and it affected our team's deadlines. Can we get a refund for that time?\n\n- Priya",
+    "company_policy_context": "For any outage exceeding the published 99.9% uptime SLA, affected customers receive an automatic prorated credit for the downtime \u2014 no request or manager approval needed, applied to the next invoice automatically.",
+    "expected_points": [
+      "confirms this is automatic per the uptime SLA, not something to request",
+      "explains the prorated credit is applied to the next invoice"
+    ],
+    "sent_reply": "Hi Priya, that outage did breach our uptime SLA, so a prorated credit is applied automatically to your next invoice \u2014 no request needed on your end. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-221",
+    "category": "Cancellation",
+    "sub_intent": "cancel_subscription",
+    "customer_name": "Alex Okafor",
+    "customer_type": "Free",
+    "sentiment": "angry",
+    "priority": "low",
+    "subject": "I want to cancel my subscription",
+    "incoming_email": "Subject: I want to cancel my subscription\n\nWe've decided to cancel our subscription. What's the process and will we lose our data right away?\n\n- Alex",
+    "company_policy_context": "Cancelling stops future billing immediately but the account and its data remain accessible in read-only mode for 30 days before deletion, giving time to export anything needed.",
+    "expected_points": [
+      "confirms billing stops immediately",
+      "explains the 30-day read-only grace period before deletion"
+    ],
+    "sent_reply": "Hi Alex, cancelling stops billing right away, and your data stays accessible read-only for 30 days so you have time to export anything you need. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-222",
+    "category": "Cancellation",
+    "sub_intent": "cancel_subscription",
+    "customer_name": "Aisha Tanaka",
+    "customer_type": "Pro",
+    "sentiment": "positive",
+    "priority": "high",
+    "subject": "How do I close my account",
+    "incoming_email": "Subject: How do I close my account\n\nWe've decided to cancel our subscription. What's the process and will we lose our data right away?\n\n- Aisha",
+    "company_policy_context": "Cancelling stops future billing immediately but the account and its data remain accessible in read-only mode for 30 days before deletion, giving time to export anything needed.",
+    "expected_points": [
+      "confirms billing stops immediately",
+      "explains the 30-day read-only grace period before deletion"
+    ],
+    "sent_reply": "Hi Aisha, cancelling stops billing right away, and your data stays accessible read-only for 30 days so you have time to export anything you need. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-223",
+    "category": "Cancellation",
+    "sub_intent": "cancel_subscription",
+    "customer_name": "Maria Rossi",
+    "customer_type": "Enterprise",
+    "sentiment": "frustrated",
+    "priority": "medium",
+    "subject": "Cancelling our plan",
+    "incoming_email": "Subject: Cancelling our plan\n\nWe've decided to cancel our subscription. What's the process and will we lose our data right away?\n\n- Maria",
+    "company_policy_context": "Cancelling stops future billing immediately but the account and its data remain accessible in read-only mode for 30 days before deletion, giving time to export anything needed.",
+    "expected_points": [
+      "confirms billing stops immediately",
+      "explains the 30-day read-only grace period before deletion"
+    ],
+    "sent_reply": "Hi Maria, cancelling stops billing right away, and your data stays accessible read-only for 30 days so you have time to export anything you need. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-224",
+    "category": "Cancellation",
+    "sub_intent": "cancel_subscription",
+    "customer_name": "Ethan Novak",
+    "customer_type": "Pro",
+    "sentiment": "neutral",
+    "priority": "medium",
+    "subject": "I want to cancel my subscription",
+    "incoming_email": "Subject: I want to cancel my subscription\n\nWe've decided to cancel our subscription. What's the process and will we lose our data right away?\n\n- Ethan",
+    "company_policy_context": "Cancelling stops future billing immediately but the account and its data remain accessible in read-only mode for 30 days before deletion, giving time to export anything needed.",
+    "expected_points": [
+      "confirms billing stops immediately",
+      "explains the 30-day read-only grace period before deletion"
+    ],
+    "sent_reply": "Hi Ethan, cancelling stops billing right away, and your data stays accessible read-only for 30 days so you have time to export anything you need. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-225",
+    "category": "Cancellation",
+    "sub_intent": "cancel_subscription",
+    "customer_name": "Aisha Rossi",
+    "customer_type": "Enterprise",
+    "sentiment": "anxious",
+    "priority": "high",
+    "subject": "How do I close my account",
+    "incoming_email": "Subject: How do I close my account\n\nWe've decided to cancel our subscription. What's the process and will we lose our data right away?\n\n- Aisha",
+    "company_policy_context": "Cancelling stops future billing immediately but the account and its data remain accessible in read-only mode for 30 days before deletion, giving time to export anything needed.",
+    "expected_points": [
+      "confirms billing stops immediately",
+      "explains the 30-day read-only grace period before deletion"
+    ],
+    "sent_reply": "Hi Aisha, cancelling stops billing right away, and your data stays accessible read-only for 30 days so you have time to export anything you need. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-226",
+    "category": "Cancellation",
+    "sub_intent": "pause_instead_of_cancel",
+    "customer_name": "Liam Haddad",
+    "customer_type": "Free",
+    "sentiment": "anxious",
+    "priority": "high",
+    "subject": "Can I pause instead of cancelling",
+    "incoming_email": "Subject: Can I pause instead of cancelling\n\nWe don't need Nimbus Cloud for the next couple of months but don't want to fully cancel and lose our setup. Is there a pause option?\n\n- Liam",
+    "company_policy_context": "Accounts on Pro/Enterprise can be paused for up to 3 months at a reduced data-retention-only rate (no feature access), fully preserving configuration; reactivating at any point during the pause restores full access instantly with no setup needed.",
+    "expected_points": [
+      "explains the pause option and that it preserves configuration",
+      "explains reactivation restores full access instantly"
+    ],
+    "sent_reply": "Hi Liam, you can pause for up to 3 months at a reduced retention-only rate \u2014 your setup stays fully intact and reactivating restores everything instantly. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-227",
+    "category": "Cancellation",
+    "sub_intent": "pause_instead_of_cancel",
+    "customer_name": "Yuki Khan",
+    "customer_type": "Pro",
+    "sentiment": "neutral",
+    "priority": "high",
+    "subject": "Temporary pause on our account",
+    "incoming_email": "Subject: Temporary pause on our account\n\nWe don't need Nimbus Cloud for the next couple of months but don't want to fully cancel and lose our setup. Is there a pause option?\n\n- Yuki",
+    "company_policy_context": "Accounts on Pro/Enterprise can be paused for up to 3 months at a reduced data-retention-only rate (no feature access), fully preserving configuration; reactivating at any point during the pause restores full access instantly with no setup needed.",
+    "expected_points": [
+      "explains the pause option and that it preserves configuration",
+      "explains reactivation restores full access instantly"
+    ],
+    "sent_reply": "Hi Yuki, you can pause for up to 3 months at a reduced retention-only rate \u2014 your setup stays fully intact and reactivating restores everything instantly. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-228",
+    "category": "Cancellation",
+    "sub_intent": "pause_instead_of_cancel",
+    "customer_name": "Priya Petrov",
+    "customer_type": "Pro",
+    "sentiment": "frustrated",
+    "priority": "high",
+    "subject": "Not ready to cancel, but need a break",
+    "incoming_email": "Subject: Not ready to cancel, but need a break\n\nWe don't need Nimbus Cloud for the next couple of months but don't want to fully cancel and lose our setup. Is there a pause option?\n\n- Priya",
+    "company_policy_context": "Accounts on Pro/Enterprise can be paused for up to 3 months at a reduced data-retention-only rate (no feature access), fully preserving configuration; reactivating at any point during the pause restores full access instantly with no setup needed.",
+    "expected_points": [
+      "explains the pause option and that it preserves configuration",
+      "explains reactivation restores full access instantly"
+    ],
+    "sent_reply": "Hi Priya, you can pause for up to 3 months at a reduced retention-only rate \u2014 your setup stays fully intact and reactivating restores everything instantly. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-229",
+    "category": "Cancellation",
+    "sub_intent": "pause_instead_of_cancel",
+    "customer_name": "Chen Byrne",
+    "customer_type": "Free",
+    "sentiment": "neutral",
+    "priority": "high",
+    "subject": "Can I pause instead of cancelling",
+    "incoming_email": "Subject: Can I pause instead of cancelling\n\nWe don't need Nimbus Cloud for the next couple of months but don't want to fully cancel and lose our setup. Is there a pause option?\n\n- Chen",
+    "company_policy_context": "Accounts on Pro/Enterprise can be paused for up to 3 months at a reduced data-retention-only rate (no feature access), fully preserving configuration; reactivating at any point during the pause restores full access instantly with no setup needed.",
+    "expected_points": [
+      "explains the pause option and that it preserves configuration",
+      "explains reactivation restores full access instantly"
+    ],
+    "sent_reply": "Hi Chen, you can pause for up to 3 months at a reduced retention-only rate \u2014 your setup stays fully intact and reactivating restores everything instantly. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-230",
+    "category": "Cancellation",
+    "sub_intent": "pause_instead_of_cancel",
+    "customer_name": "Priya Khan",
+    "customer_type": "Free",
+    "sentiment": "neutral",
+    "priority": "medium",
+    "subject": "Temporary pause on our account",
+    "incoming_email": "Subject: Temporary pause on our account\n\nWe don't need Nimbus Cloud for the next couple of months but don't want to fully cancel and lose our setup. Is there a pause option?\n\n- Priya",
+    "company_policy_context": "Accounts on Pro/Enterprise can be paused for up to 3 months at a reduced data-retention-only rate (no feature access), fully preserving configuration; reactivating at any point during the pause restores full access instantly with no setup needed.",
+    "expected_points": [
+      "explains the pause option and that it preserves configuration",
+      "explains reactivation restores full access instantly"
+    ],
+    "sent_reply": "Hi Priya, you can pause for up to 3 months at a reduced retention-only rate \u2014 your setup stays fully intact and reactivating restores everything instantly. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-231",
+    "category": "General Inquiry",
+    "sub_intent": "data_export_ownership_question",
+    "customer_name": "Noah Murphy",
+    "customer_type": "Enterprise",
+    "sentiment": "positive",
+    "priority": "medium",
+    "subject": "Who owns the data we put into Nimbus Cloud",
+    "incoming_email": "Subject: Who owns the data we put into Nimbus Cloud\n\nQuick question before we commit further: if we ever leave, do we fully own and can export all our data?\n\n- Noah",
+    "company_policy_context": "Customers retain full ownership of all data entered into Nimbus Cloud at all times; full export (CSV and JSON) is available on-demand at any time, including during an active subscription or the 30-day post-cancellation window, with no extra fee.",
+    "expected_points": [
+      "confirms the customer retains full data ownership",
+      "confirms on-demand export is available anytime with no fee"
+    ],
+    "sent_reply": "Hi Noah, you fully own your data at all times, and full CSV/JSON export is available on-demand any time, no extra fee. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-232",
+    "category": "General Inquiry",
+    "sub_intent": "data_export_ownership_question",
+    "customer_name": "Maria Byrne",
+    "customer_type": "Pro",
+    "sentiment": "neutral",
+    "priority": "low",
+    "subject": "Data ownership question",
+    "incoming_email": "Subject: Data ownership question\n\nQuick question before we commit further: if we ever leave, do we fully own and can export all our data?\n\n- Maria",
+    "company_policy_context": "Customers retain full ownership of all data entered into Nimbus Cloud at all times; full export (CSV and JSON) is available on-demand at any time, including during an active subscription or the 30-day post-cancellation window, with no extra fee.",
+    "expected_points": [
+      "confirms the customer retains full data ownership",
+      "confirms on-demand export is available anytime with no fee"
+    ],
+    "sent_reply": "Hi Maria, you fully own your data at all times, and full CSV/JSON export is available on-demand any time, no extra fee. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-233",
+    "category": "General Inquiry",
+    "sub_intent": "data_export_ownership_question",
+    "customer_name": "Fatima Diaz",
+    "customer_type": "Pro",
+    "sentiment": "positive",
+    "priority": "low",
+    "subject": "Can we always export our own data",
+    "incoming_email": "Subject: Can we always export our own data\n\nQuick question before we commit further: if we ever leave, do we fully own and can export all our data?\n\n- Fatima",
+    "company_policy_context": "Customers retain full ownership of all data entered into Nimbus Cloud at all times; full export (CSV and JSON) is available on-demand at any time, including during an active subscription or the 30-day post-cancellation window, with no extra fee.",
+    "expected_points": [
+      "confirms the customer retains full data ownership",
+      "confirms on-demand export is available anytime with no fee"
+    ],
+    "sent_reply": "Hi Fatima, you fully own your data at all times, and full CSV/JSON export is available on-demand any time, no extra fee. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-234",
+    "category": "General Inquiry",
+    "sub_intent": "data_export_ownership_question",
+    "customer_name": "Omar Tanaka",
+    "customer_type": "Pro",
+    "sentiment": "angry",
+    "priority": "low",
+    "subject": "Who owns the data we put into Nimbus Cloud",
+    "incoming_email": "Subject: Who owns the data we put into Nimbus Cloud\n\nQuick question before we commit further: if we ever leave, do we fully own and can export all our data?\n\n- Omar",
+    "company_policy_context": "Customers retain full ownership of all data entered into Nimbus Cloud at all times; full export (CSV and JSON) is available on-demand at any time, including during an active subscription or the 30-day post-cancellation window, with no extra fee.",
+    "expected_points": [
+      "confirms the customer retains full data ownership",
+      "confirms on-demand export is available anytime with no fee"
+    ],
+    "sent_reply": "Hi Omar, you fully own your data at all times, and full CSV/JSON export is available on-demand any time, no extra fee. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-235",
+    "category": "General Inquiry",
+    "sub_intent": "data_export_ownership_question",
+    "customer_name": "Fatima Petrov",
+    "customer_type": "Free",
+    "sentiment": "neutral",
+    "priority": "high",
+    "subject": "Data ownership question",
+    "incoming_email": "Subject: Data ownership question\n\nQuick question before we commit further: if we ever leave, do we fully own and can export all our data?\n\n- Fatima",
+    "company_policy_context": "Customers retain full ownership of all data entered into Nimbus Cloud at all times; full export (CSV and JSON) is available on-demand at any time, including during an active subscription or the 30-day post-cancellation window, with no extra fee.",
+    "expected_points": [
+      "confirms the customer retains full data ownership",
+      "confirms on-demand export is available anytime with no fee"
+    ],
+    "sent_reply": "Hi Fatima, you fully own your data at all times, and full CSV/JSON export is available on-demand any time, no extra fee. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-236",
+    "category": "General Inquiry",
+    "sub_intent": "compliance_certification_question",
+    "customer_name": "Omar Khan",
+    "customer_type": "Free",
+    "sentiment": "angry",
+    "priority": "medium",
+    "subject": "Do you have SOC 2 certification",
+    "incoming_email": "Subject: Do you have SOC 2 certification\n\nOur procurement team needs to know if Nimbus Cloud is SOC 2 certified before we can move forward.\n\n- Omar",
+    "company_policy_context": "Nimbus Cloud holds a current SOC 2 Type II report, available under NDA via the Trust Center at trust.nimbuscloud.com; support can send the NDA directly rather than routing this to sales.",
+    "expected_points": [
+      "confirms SOC 2 Type II status",
+      "explains it's available under NDA via the Trust Center, sent directly"
+    ],
+    "sent_reply": "Hi Omar, yes \u2014 we hold a current SOC 2 Type II report, available under NDA via our Trust Center. I can send the NDA over directly. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-237",
+    "category": "General Inquiry",
+    "sub_intent": "compliance_certification_question",
+    "customer_name": "Alex Okafor",
+    "customer_type": "Pro",
+    "sentiment": "positive",
+    "priority": "medium",
+    "subject": "Compliance documentation request",
+    "incoming_email": "Subject: Compliance documentation request\n\nOur procurement team needs to know if Nimbus Cloud is SOC 2 certified before we can move forward.\n\n- Alex",
+    "company_policy_context": "Nimbus Cloud holds a current SOC 2 Type II report, available under NDA via the Trust Center at trust.nimbuscloud.com; support can send the NDA directly rather than routing this to sales.",
+    "expected_points": [
+      "confirms SOC 2 Type II status",
+      "explains it's available under NDA via the Trust Center, sent directly"
+    ],
+    "sent_reply": "Hi Alex, yes \u2014 we hold a current SOC 2 Type II report, available under NDA via our Trust Center. I can send the NDA over directly. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-238",
+    "category": "General Inquiry",
+    "sub_intent": "compliance_certification_question",
+    "customer_name": "Ethan Novak",
+    "customer_type": "Pro",
+    "sentiment": "angry",
+    "priority": "low",
+    "subject": "Need your security certifications for procurement",
+    "incoming_email": "Subject: Need your security certifications for procurement\n\nOur procurement team needs to know if Nimbus Cloud is SOC 2 certified before we can move forward.\n\n- Ethan",
+    "company_policy_context": "Nimbus Cloud holds a current SOC 2 Type II report, available under NDA via the Trust Center at trust.nimbuscloud.com; support can send the NDA directly rather than routing this to sales.",
+    "expected_points": [
+      "confirms SOC 2 Type II status",
+      "explains it's available under NDA via the Trust Center, sent directly"
+    ],
+    "sent_reply": "Hi Ethan, yes \u2014 we hold a current SOC 2 Type II report, available under NDA via our Trust Center. I can send the NDA over directly. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-239",
+    "category": "General Inquiry",
+    "sub_intent": "compliance_certification_question",
+    "customer_name": "Yuki Wang",
+    "customer_type": "Enterprise",
+    "sentiment": "angry",
+    "priority": "high",
+    "subject": "Do you have SOC 2 certification",
+    "incoming_email": "Subject: Do you have SOC 2 certification\n\nOur procurement team needs to know if Nimbus Cloud is SOC 2 certified before we can move forward.\n\n- Yuki",
+    "company_policy_context": "Nimbus Cloud holds a current SOC 2 Type II report, available under NDA via the Trust Center at trust.nimbuscloud.com; support can send the NDA directly rather than routing this to sales.",
+    "expected_points": [
+      "confirms SOC 2 Type II status",
+      "explains it's available under NDA via the Trust Center, sent directly"
+    ],
+    "sent_reply": "Hi Yuki, yes \u2014 we hold a current SOC 2 Type II report, available under NDA via our Trust Center. I can send the NDA over directly. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-240",
+    "category": "General Inquiry",
+    "sub_intent": "compliance_certification_question",
+    "customer_name": "Yuki Shah",
+    "customer_type": "Free",
+    "sentiment": "frustrated",
+    "priority": "high",
+    "subject": "Compliance documentation request",
+    "incoming_email": "Subject: Compliance documentation request\n\nOur procurement team needs to know if Nimbus Cloud is SOC 2 certified before we can move forward.\n\n- Yuki",
+    "company_policy_context": "Nimbus Cloud holds a current SOC 2 Type II report, available under NDA via the Trust Center at trust.nimbuscloud.com; support can send the NDA directly rather than routing this to sales.",
+    "expected_points": [
+      "confirms SOC 2 Type II status",
+      "explains it's available under NDA via the Trust Center, sent directly"
+    ],
+    "sent_reply": "Hi Yuki, yes \u2014 we hold a current SOC 2 Type II report, available under NDA via our Trust Center. I can send the NDA over directly. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-241",
+    "category": "Complaints",
+    "sub_intent": "poor_support_experience",
+    "customer_name": "Ngozi Kim",
+    "customer_type": "Enterprise",
+    "sentiment": "frustrated",
+    "priority": "low",
+    "subject": "Very unhappy with my last support interaction",
+    "incoming_email": "Subject: Very unhappy with my last support interaction\n\nMy last support ticket was left unanswered for 45 days and when I finally got a reply it didn't even address my question. This isn't the service I'm paying for.\n\n- Ngozi",
+    "company_policy_context": "Any complaint about response quality or delay is escalated to a team lead for direct follow-up within 4 business hours, and the customer's original unresolved issue is re-opened and prioritized as high, not treated as a separate ticket.",
+    "expected_points": [
+      "confirms escalation to a team lead within 4 business hours",
+      "confirms the original issue is re-opened as high priority"
+    ],
+    "sent_reply": "Hi Ngozi, I'm sorry about that experience \u2014 I'm escalating this to a team lead who'll follow up within 4 business hours, and I'm re-opening your original issue as high priority. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-242",
+    "category": "Complaints",
+    "sub_intent": "poor_support_experience",
+    "customer_name": "Sofia Wang",
+    "customer_type": "Free",
+    "sentiment": "positive",
+    "priority": "low",
+    "subject": "Bad experience with your team",
+    "incoming_email": "Subject: Bad experience with your team\n\nMy last support ticket was left unanswered for 5 days and when I finally got a reply it didn't even address my question. This isn't the service I'm paying for.\n\n- Sofia",
+    "company_policy_context": "Any complaint about response quality or delay is escalated to a team lead for direct follow-up within 4 business hours, and the customer's original unresolved issue is re-opened and prioritized as high, not treated as a separate ticket.",
+    "expected_points": [
+      "confirms escalation to a team lead within 4 business hours",
+      "confirms the original issue is re-opened as high priority"
+    ],
+    "sent_reply": "Hi Sofia, I'm sorry about that experience \u2014 I'm escalating this to a team lead who'll follow up within 4 business hours, and I'm re-opening your original issue as high priority. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-243",
+    "category": "Complaints",
+    "sub_intent": "poor_support_experience",
+    "customer_name": "Liam Novak",
+    "customer_type": "Enterprise",
+    "sentiment": "neutral",
+    "priority": "low",
+    "subject": "Complaint about how my ticket was handled",
+    "incoming_email": "Subject: Complaint about how my ticket was handled\n\nMy last support ticket was left unanswered for 20 days and when I finally got a reply it didn't even address my question. This isn't the service I'm paying for.\n\n- Liam",
+    "company_policy_context": "Any complaint about response quality or delay is escalated to a team lead for direct follow-up within 4 business hours, and the customer's original unresolved issue is re-opened and prioritized as high, not treated as a separate ticket.",
+    "expected_points": [
+      "confirms escalation to a team lead within 4 business hours",
+      "confirms the original issue is re-opened as high priority"
+    ],
+    "sent_reply": "Hi Liam, I'm sorry about that experience \u2014 I'm escalating this to a team lead who'll follow up within 4 business hours, and I'm re-opening your original issue as high priority. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-244",
+    "category": "Complaints",
+    "sub_intent": "poor_support_experience",
+    "customer_name": "Jordan Tanaka",
+    "customer_type": "Pro",
+    "sentiment": "neutral",
+    "priority": "low",
+    "subject": "Very unhappy with my last support interaction",
+    "incoming_email": "Subject: Very unhappy with my last support interaction\n\nMy last support ticket was left unanswered for 20 days and when I finally got a reply it didn't even address my question. This isn't the service I'm paying for.\n\n- Jordan",
+    "company_policy_context": "Any complaint about response quality or delay is escalated to a team lead for direct follow-up within 4 business hours, and the customer's original unresolved issue is re-opened and prioritized as high, not treated as a separate ticket.",
+    "expected_points": [
+      "confirms escalation to a team lead within 4 business hours",
+      "confirms the original issue is re-opened as high priority"
+    ],
+    "sent_reply": "Hi Jordan, I'm sorry about that experience \u2014 I'm escalating this to a team lead who'll follow up within 4 business hours, and I'm re-opening your original issue as high priority. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-245",
+    "category": "Complaints",
+    "sub_intent": "poor_support_experience",
+    "customer_name": "Grace Okafor",
+    "customer_type": "Enterprise",
+    "sentiment": "positive",
+    "priority": "low",
+    "subject": "Bad experience with your team",
+    "incoming_email": "Subject: Bad experience with your team\n\nMy last support ticket was left unanswered for 3 days and when I finally got a reply it didn't even address my question. This isn't the service I'm paying for.\n\n- Grace",
+    "company_policy_context": "Any complaint about response quality or delay is escalated to a team lead for direct follow-up within 4 business hours, and the customer's original unresolved issue is re-opened and prioritized as high, not treated as a separate ticket.",
+    "expected_points": [
+      "confirms escalation to a team lead within 4 business hours",
+      "confirms the original issue is re-opened as high priority"
+    ],
+    "sent_reply": "Hi Grace, I'm sorry about that experience \u2014 I'm escalating this to a team lead who'll follow up within 4 business hours, and I'm re-opening your original issue as high priority. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-246",
+    "category": "Complaints",
+    "sub_intent": "product_not_as_advertised",
+    "customer_name": "Omar Ahmed",
+    "customer_type": "Pro",
+    "sentiment": "anxious",
+    "priority": "high",
+    "subject": "This feature doesn't work like your marketing said",
+    "incoming_email": "Subject: This feature doesn't work like your marketing said\n\nThe automation feature was advertised as working across all integrations, but it clearly doesn't work with Slack. I feel misled.\n\n- Omar",
+    "company_policy_context": "When a customer reports a documented feature gap versus marketing claims, support confirms the actual current scope in writing, files a documentation-accuracy ticket with the marketing/docs team, and offers a partial account credit for the affected billing cycle as goodwill, without needing manager approval.",
+    "expected_points": [
+      "confirms the actual current feature scope in writing",
+      "offers a goodwill account credit without needing approval"
+    ],
+    "sent_reply": "Hi Omar, you're right that it doesn't currently cover Slack \u2014 I've flagged this to our docs team to fix the description, and I'd like to credit your account for this cycle as an apology. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-247",
+    "category": "Complaints",
+    "sub_intent": "product_not_as_advertised",
+    "customer_name": "Jordan Shah",
+    "customer_type": "Free",
+    "sentiment": "anxious",
+    "priority": "high",
+    "subject": "Misleading feature description",
+    "incoming_email": "Subject: Misleading feature description\n\nThe automation feature was advertised as working across all integrations, but it clearly doesn't work with Slack. I feel misled.\n\n- Jordan",
+    "company_policy_context": "When a customer reports a documented feature gap versus marketing claims, support confirms the actual current scope in writing, files a documentation-accuracy ticket with the marketing/docs team, and offers a partial account credit for the affected billing cycle as goodwill, without needing manager approval.",
+    "expected_points": [
+      "confirms the actual current feature scope in writing",
+      "offers a goodwill account credit without needing approval"
+    ],
+    "sent_reply": "Hi Jordan, you're right that it doesn't currently cover Slack \u2014 I've flagged this to our docs team to fix the description, and I'd like to credit your account for this cycle as an apology. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-248",
+    "category": "Complaints",
+    "sub_intent": "product_not_as_advertised",
+    "customer_name": "Omar Lee",
+    "customer_type": "Free",
+    "sentiment": "angry",
+    "priority": "high",
+    "subject": "Product doesn't match what was advertised",
+    "incoming_email": "Subject: Product doesn't match what was advertised\n\nThe automation feature was advertised as working across all integrations, but it clearly doesn't work with Slack. I feel misled.\n\n- Omar",
+    "company_policy_context": "When a customer reports a documented feature gap versus marketing claims, support confirms the actual current scope in writing, files a documentation-accuracy ticket with the marketing/docs team, and offers a partial account credit for the affected billing cycle as goodwill, without needing manager approval.",
+    "expected_points": [
+      "confirms the actual current feature scope in writing",
+      "offers a goodwill account credit without needing approval"
+    ],
+    "sent_reply": "Hi Omar, you're right that it doesn't currently cover Slack \u2014 I've flagged this to our docs team to fix the description, and I'd like to credit your account for this cycle as an apology. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-249",
+    "category": "Complaints",
+    "sub_intent": "product_not_as_advertised",
+    "customer_name": "Ethan Silva",
+    "customer_type": "Enterprise",
+    "sentiment": "positive",
+    "priority": "medium",
+    "subject": "This feature doesn't work like your marketing said",
+    "incoming_email": "Subject: This feature doesn't work like your marketing said\n\nThe automation feature was advertised as working across all integrations, but it clearly doesn't work with Slack. I feel misled.\n\n- Ethan",
+    "company_policy_context": "When a customer reports a documented feature gap versus marketing claims, support confirms the actual current scope in writing, files a documentation-accuracy ticket with the marketing/docs team, and offers a partial account credit for the affected billing cycle as goodwill, without needing manager approval.",
+    "expected_points": [
+      "confirms the actual current feature scope in writing",
+      "offers a goodwill account credit without needing approval"
+    ],
+    "sent_reply": "Hi Ethan, you're right that it doesn't currently cover Slack \u2014 I've flagged this to our docs team to fix the description, and I'd like to credit your account for this cycle as an apology. Best, Nimbus Cloud Support"
+  },
+  {
+    "id": "TCK-250",
+    "category": "Complaints",
+    "sub_intent": "product_not_as_advertised",
+    "customer_name": "Alex Okafor",
+    "customer_type": "Free",
+    "sentiment": "anxious",
+    "priority": "medium",
+    "subject": "Misleading feature description",
+    "incoming_email": "Subject: Misleading feature description\n\nThe automation feature was advertised as working across all integrations, but it clearly doesn't work with Slack. I feel misled.\n\n- Alex",
+    "company_policy_context": "When a customer reports a documented feature gap versus marketing claims, support confirms the actual current scope in writing, files a documentation-accuracy ticket with the marketing/docs team, and offers a partial account credit for the affected billing cycle as goodwill, without needing manager approval.",
+    "expected_points": [
+      "confirms the actual current feature scope in writing",
+      "offers a goodwill account credit without needing approval"
+    ],
+    "sent_reply": "Hi Alex, you're right that it doesn't currently cover Slack \u2014 I've flagged this to our docs team to fix the description, and I'd like to credit your account for this cycle as an apology. Best, Nimbus Cloud Support"
+  }
+]

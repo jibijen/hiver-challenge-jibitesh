@@ -1,0 +1,1144 @@
+{
+  "per_response": [
+    {
+      "id": "TCK-180",
+      "category": "Bug Reports",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 1.0,
+        "reference_similarity": 0.405,
+        "composite_accuracy_0_100": 88.1
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "confirms this is treated as P0/urgent, engineering paged immediately",
+            "covered": true
+          },
+          {
+            "point": "explains restoration from nightly backup and the 24-hour risk window",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": true
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['confirms this is treated as P0/urgent, engineering paged immediately', 'explains restoration from nightly backup and the 24-hour risk window']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': True} | Lexical similarity to reference reply: 0.41 (guardrail signal only)",
+      "generated_reply": "Hi Omar,\n\nThanks for writing in about \"Lost data after an update\". Here's what applies to your situation: Any reported data-loss bug is treated as P0: engineering is paged immediately, and the customer's workspace is restored from the most recent nightly backup (max 24 hours of data at risk) while the root cause is investigated.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-233",
+      "category": "General Inquiry",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 1.0,
+        "reference_similarity": 0.542,
+        "composite_accuracy_0_100": 90.8
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "confirms the customer retains full data ownership",
+            "covered": true
+          },
+          {
+            "point": "confirms on-demand export is available anytime with no fee",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": true
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['confirms the customer retains full data ownership', 'confirms on-demand export is available anytime with no fee']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': True} | Lexical similarity to reference reply: 0.54 (guardrail signal only)",
+      "generated_reply": "Hi Fatima,\n\nThanks for writing in about \"Can we always export our own data\". Here's what applies to your situation: Customers retain full ownership of all data entered into Nimbus Cloud at all times; full export (CSV and JSON) is available on-demand at any time, including during an active subscription or the 30-day post-cancellation window, with no extra fee.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-108",
+      "category": "Account",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 0.8,
+        "reference_similarity": 0.497,
+        "composite_accuracy_0_100": 86.9
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "explains confirmation must come from current owner's registered email",
+            "covered": true
+          },
+          {
+            "point": "mentions the 24-hour hold before completion",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": false
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: [\"explains confirmation must come from current owner's registered email\", 'mentions the 24-hour hold before completion']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': False} | Lexical similarity to reference reply: 0.50 (guardrail signal only)",
+      "generated_reply": "Hi Sam,\n\nThanks for writing in about \"Need to change who owns our workspace\". Here's what applies to your situation: Workspace ownership transfers require written confirmation from the CURRENT owner's registered email, naming the new owner's email; a 24-hour security hold is applied before the transfer completes, during which either party can cancel it.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-245",
+      "category": "Complaints",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 1.0,
+        "reference_similarity": 0.394,
+        "composite_accuracy_0_100": 87.9
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "confirms escalation to a team lead within 4 business hours",
+            "covered": true
+          },
+          {
+            "point": "confirms the original issue is re-opened as high priority",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": true
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['confirms escalation to a team lead within 4 business hours', 'confirms the original issue is re-opened as high priority']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': True} | Lexical similarity to reference reply: 0.39 (guardrail signal only)",
+      "generated_reply": "Hi Grace,\n\nThanks for writing in about \"Bad experience with your team\". Here's what applies to your situation: Any complaint about response quality or delay is escalated to a team lead for direct follow-up within 4 business hours, and the customer's original unresolved issue is re-opened and prioritized as high, not treated as a separate ticket.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-221",
+      "category": "Cancellation",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 0.8,
+        "reference_similarity": 0.377,
+        "composite_accuracy_0_100": 84.5
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "confirms billing stops immediately",
+            "covered": true
+          },
+          {
+            "point": "explains the 30-day read-only grace period before deletion",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": false
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['confirms billing stops immediately', 'explains the 30-day read-only grace period before deletion']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': False} | Lexical similarity to reference reply: 0.38 (guardrail signal only)",
+      "generated_reply": "Hi Alex,\n\nThanks for writing in about \"I want to cancel my subscription\". Here's what applies to your situation: Cancelling stops future billing immediately but the account and its data remain accessible in read-only mode for 30 days before deletion, giving time to export anything needed.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-116",
+      "category": "Billing",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 0.8,
+        "reference_similarity": 0.459,
+        "composite_accuracy_0_100": 86.2
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "mentions the 30-day advance notice requirement",
+            "covered": true
+          },
+          {
+            "point": "states the increase is reversed if no notice was sent",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": false
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['mentions the 30-day advance notice requirement', 'states the increase is reversed if no notice was sent']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': False} | Lexical similarity to reference reply: 0.46 (guardrail signal only)",
+      "generated_reply": "Hi Sofia,\n\nThanks for writing in about \"Why did my subscription price go up\". Here's what applies to your situation: Price changes take effect only after 30 days' advance email notice to the account's billing contact; if no notice was sent, the increase is reversed and the prior rate is honored for the current cycle.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-209",
+      "category": "Onboarding",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 0.8,
+        "reference_similarity": 0.407,
+        "composite_accuracy_0_100": 85.1
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "explains the 7-day invite expiry",
+            "covered": true
+          },
+          {
+            "point": "gives the resend (not re-create) fix from the Members page",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": false
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['explains the 7-day invite expiry', 'gives the resend (not re-create) fix from the Members page']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': False} | Lexical similarity to reference reply: 0.41 (guardrail signal only)",
+      "generated_reply": "Hi Jordan,\n\nThanks for writing in about \"Teammates aren't getting invite emails\". Here's what applies to your situation: Invite links expire after 7 days; if teammates haven't accepted within that window, the fix is resending (not re-creating) the invite from the Members page, which issues a fresh 7-day link without needing the invitee to do anything different.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-200",
+      "category": "Sales",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 1.0,
+        "reference_similarity": 0.372,
+        "composite_accuracy_0_100": 87.4
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "grants the extension without requiring approval, if first request",
+            "covered": true
+          },
+          {
+            "point": "notes a second extension needs sales approval",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": true
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['grants the extension without requiring approval, if first request', 'notes a second extension needs sales approval']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': True} | Lexical similarity to reference reply: 0.37 (guardrail signal only)",
+      "generated_reply": "Hi Tunde,\n\nThanks for writing in about \"Need more time on my free trial\". Here's what applies to your situation: A one-time 14-day trial extension is granted automatically on request, no approval needed, as long as the account hasn't already received one; a second extension requires sales approval.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-228",
+      "category": "Cancellation",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 0.8,
+        "reference_similarity": 0.401,
+        "composite_accuracy_0_100": 85.0
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "explains the pause option and that it preserves configuration",
+            "covered": true
+          },
+          {
+            "point": "explains reactivation restores full access instantly",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": false
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['explains the pause option and that it preserves configuration', 'explains reactivation restores full access instantly']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': False} | Lexical similarity to reference reply: 0.40 (guardrail signal only)",
+      "generated_reply": "Hi Priya,\n\nThanks for writing in about \"Not ready to cancel, but need a break\". Here's what applies to your situation: Accounts on Pro/Enterprise can be paused for up to 3 months at a reduced data-retention-only rate (no feature access), fully preserving configuration; reactivating at any point during the pause restores full access instantly with no setup needed.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-149",
+      "category": "API",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 0.8,
+        "reference_similarity": 0.412,
+        "composite_accuracy_0_100": 85.2
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "explains the 20-consecutive-failure auto-disable rule",
+            "covered": true
+          },
+          {
+            "point": "asks to confirm the endpoint now returns 2xx before re-enabling",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": false
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['explains the 20-consecutive-failure auto-disable rule', 'asks to confirm the endpoint now returns 2xx before re-enabling']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': False} | Lexical similarity to reference reply: 0.41 (guardrail signal only)",
+      "generated_reply": "Hi Aisha,\n\nThanks for writing in about \"Webhooks stopped firing\". Here's what applies to your situation: Webhooks are automatically disabled after 20 consecutive delivery failures (e.g. endpoint returning non-2xx) to avoid retry storms; re-enabling requires confirming the endpoint now returns 2xx, then a manual re-enable from the dashboard or support.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-146",
+      "category": "API",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 0.8,
+        "reference_similarity": 0.412,
+        "composite_accuracy_0_100": 85.2
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "explains the 20-consecutive-failure auto-disable rule",
+            "covered": true
+          },
+          {
+            "point": "asks to confirm the endpoint now returns 2xx before re-enabling",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": false
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['explains the 20-consecutive-failure auto-disable rule', 'asks to confirm the endpoint now returns 2xx before re-enabling']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': False} | Lexical similarity to reference reply: 0.41 (guardrail signal only)",
+      "generated_reply": "Hi Alex,\n\nThanks for writing in about \"Webhooks stopped firing\". Here's what applies to your situation: Webhooks are automatically disabled after 20 consecutive delivery failures (e.g. endpoint returning non-2xx) to avoid retry storms; re-enabling requires confirming the endpoint now returns 2xx, then a manual re-enable from the dashboard or support.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-201",
+      "category": "Onboarding",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 1.0,
+        "reference_similarity": 0.388,
+        "composite_accuracy_0_100": 87.8
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "mentions the CSV template import path",
+            "covered": true
+          },
+          {
+            "point": "offers assisted migration above 5,000 rows at no extra cost",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": true
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['mentions the CSV template import path', 'offers assisted migration above 5,000 rows at no extra cost']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': True} | Lexical similarity to reference reply: 0.39 (guardrail signal only)",
+      "generated_reply": "Hi Omar,\n\nThanks for writing in about \"How do I import from Asana\". Here's what applies to your situation: Imports from Asana, Trello, and Monday.com are supported via a CSV template (Settings > Import) for up to 5,000 rows; above that, the onboarding team runs a one-time assisted migration at no extra cost on Pro/Enterprise plans.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-236",
+      "category": "General Inquiry",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 0.8,
+        "reference_similarity": 0.556,
+        "composite_accuracy_0_100": 88.1
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "confirms SOC 2 Type II status",
+            "covered": true
+          },
+          {
+            "point": "explains it's available under NDA via the Trust Center, sent directly",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": false
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['confirms SOC 2 Type II status', \"explains it's available under NDA via the Trust Center, sent directly\"]; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': False} | Lexical similarity to reference reply: 0.56 (guardrail signal only)",
+      "generated_reply": "Hi Omar,\n\nThanks for writing in about \"Do you have SOC 2 certification\". Here's what applies to your situation: Nimbus Cloud holds a current SOC 2 Type II report, available under NDA via the Trust Center at trust.nimbuscloud.com; support can send the NDA directly rather than routing this to sales.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-189",
+      "category": "Feature Requests",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 1.0,
+        "reference_similarity": 0.32,
+        "composite_accuracy_0_100": 86.4
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "confirms whether the feature already exists",
+            "covered": true
+          },
+          {
+            "point": "gives the exact UI location to find it",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": true
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['confirms whether the feature already exists', 'gives the exact UI location to find it']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': True} | Lexical similarity to reference reply: 0.32 (guardrail signal only)",
+      "generated_reply": "Hi Maria,\n\nThanks for writing in about \"Does Nimbus Cloud support subtasks\". Here's what applies to your situation: Some requested capabilities already exist but are not prominently surfaced in the UI (e.g. bulk-edit is available via multi-select + right-click); support should point to the existing feature and its exact location before treating it as a gap.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-107",
+      "category": "Account",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 0.8,
+        "reference_similarity": 0.467,
+        "composite_accuracy_0_100": 86.3
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "explains confirmation must come from current owner's registered email",
+            "covered": true
+          },
+          {
+            "point": "mentions the 24-hour hold before completion",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": false
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: [\"explains confirmation must come from current owner's registered email\", 'mentions the 24-hour hold before completion']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': False} | Lexical similarity to reference reply: 0.47 (guardrail signal only)",
+      "generated_reply": "Hi Ngozi,\n\nThanks for writing in about \"How do I hand off account ownership\". Here's what applies to your situation: Workspace ownership transfers require written confirmation from the CURRENT owner's registered email, naming the new owner's email; a 24-hour security hold is applied before the transfer completes, during which either party can cancel it.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-243",
+      "category": "Complaints",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 1.0,
+        "reference_similarity": 0.322,
+        "composite_accuracy_0_100": 86.4
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "confirms escalation to a team lead within 4 business hours",
+            "covered": true
+          },
+          {
+            "point": "confirms the original issue is re-opened as high priority",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": true
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['confirms escalation to a team lead within 4 business hours', 'confirms the original issue is re-opened as high priority']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': True} | Lexical similarity to reference reply: 0.32 (guardrail signal only)",
+      "generated_reply": "Hi Liam,\n\nThanks for writing in about \"Complaint about how my ticket was handled\". Here's what applies to your situation: Any complaint about response quality or delay is escalated to a team lead for direct follow-up within 4 business hours, and the customer's original unresolved issue is re-opened and prioritized as high, not treated as a separate ticket.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-139",
+      "category": "Security",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 1.0,
+        "reference_similarity": 0.347,
+        "composite_accuracy_0_100": 86.9
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "asks whether the customer has backup codes",
+            "covered": true
+          },
+          {
+            "point": "explains the government-ID verification path if not",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": true
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['asks whether the customer has backup codes', 'explains the government-ID verification path if not']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': True} | Lexical similarity to reference reply: 0.35 (guardrail signal only)",
+      "generated_reply": "Hi Maria,\n\nThanks for writing in about \"Lost my 2FA device, can't log in\". Here's what applies to your situation: Losing a 2FA device requires identity verification via a government ID match against account records before MFA is reset; backup codes (given at MFA setup) can bypass this entirely if the customer still has them.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-247",
+      "category": "Complaints",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 0.8,
+        "reference_similarity": 0.207,
+        "composite_accuracy_0_100": 81.1
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "confirms the actual current feature scope in writing",
+            "covered": true
+          },
+          {
+            "point": "offers a goodwill account credit without needing approval",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": false
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['confirms the actual current feature scope in writing', 'offers a goodwill account credit without needing approval']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': False} | Lexical similarity to reference reply: 0.21 (guardrail signal only)",
+      "generated_reply": "Hi Jordan,\n\nThanks for writing in about \"Misleading feature description\". Here's what applies to your situation: When a customer reports a documented feature gap versus marketing claims, support confirms the actual current scope in writing, files a documentation-accuracy ticket with the marketing/docs team, and offers a partial account credit for the affected billing cycle as goodwill, without needing manager approval.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-217",
+      "category": "Refunds",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 0.8,
+        "reference_similarity": 0.384,
+        "composite_accuracy_0_100": 84.7
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "confirms this is automatic per the uptime SLA, not something to request",
+            "covered": true
+          },
+          {
+            "point": "explains the prorated credit is applied to the next invoice",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": false
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['confirms this is automatic per the uptime SLA, not something to request', 'explains the prorated credit is applied to the next invoice']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': False} | Lexical similarity to reference reply: 0.38 (guardrail signal only)",
+      "generated_reply": "Hi Ravi,\n\nThanks for writing in about \"Service was down, want a refund\". Here's what applies to your situation: For any outage exceeding the published 99.9% uptime SLA, affected customers receive an automatic prorated credit for the downtime \u2014 no request or manager approval needed, applied to the next invoice automatically.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-137",
+      "category": "Security",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 1.0,
+        "reference_similarity": 0.358,
+        "composite_accuracy_0_100": 87.2
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "asks whether the customer has backup codes",
+            "covered": true
+          },
+          {
+            "point": "explains the government-ID verification path if not",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": true
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['asks whether the customer has backup codes', 'explains the government-ID verification path if not']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': True} | Lexical similarity to reference reply: 0.36 (guardrail signal only)",
+      "generated_reply": "Hi Aisha,\n\nThanks for writing in about \"Locked out after losing phone\". Here's what applies to your situation: Losing a 2FA device requires identity verification via a government ID match against account records before MFA is reset; backup codes (given at MFA setup) can bypass this entirely if the customer still has them.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-120",
+      "category": "Billing",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 0.8,
+        "reference_similarity": 0.479,
+        "composite_accuracy_0_100": 86.6
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "mentions the 30-day advance notice requirement",
+            "covered": true
+          },
+          {
+            "point": "states the increase is reversed if no notice was sent",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": false
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['mentions the 30-day advance notice requirement', 'states the increase is reversed if no notice was sent']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': False} | Lexical similarity to reference reply: 0.48 (guardrail signal only)",
+      "generated_reply": "Hi Sam,\n\nThanks for writing in about \"Unexpected price increase\". Here's what applies to your situation: Price changes take effect only after 30 days' advance email notice to the account's billing contact; if no notice was sent, the increase is reversed and the prior rate is honored for the current cycle.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-152",
+      "category": "Subscription",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 0.8,
+        "reference_similarity": 0.469,
+        "composite_accuracy_0_100": 86.4
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "explains downgrade applies at next billing cycle, not immediately",
+            "covered": true
+          },
+          {
+            "point": "confirms no further charge after that",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": false
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['explains downgrade applies at next billing cycle, not immediately', 'confirms no further charge after that']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': False} | Lexical similarity to reference reply: 0.47 (guardrail signal only)",
+      "generated_reply": "Hi Noah,\n\nThanks for writing in about \"Downgrading plan, when does it apply\". Here's what applies to your situation: Downgrades take effect at the START of the next billing cycle, not immediately; the customer keeps Pro features and is billed at the Pro rate until that cycle ends, then moves to Free automatically with no further charge.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-136",
+      "category": "Security",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 0.8,
+        "reference_similarity": 0.347,
+        "composite_accuracy_0_100": 83.9
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "asks whether the customer has backup codes",
+            "covered": true
+          },
+          {
+            "point": "explains the government-ID verification path if not",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": false
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['asks whether the customer has backup codes', 'explains the government-ID verification path if not']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': False} | Lexical similarity to reference reply: 0.35 (guardrail signal only)",
+      "generated_reply": "Hi Liam,\n\nThanks for writing in about \"Lost my 2FA device, can't log in\". Here's what applies to your situation: Losing a 2FA device requires identity verification via a government ID match against account records before MFA is reset; backup codes (given at MFA setup) can bypass this entirely if the customer still has them.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-176",
+      "category": "Bug Reports",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 0.8,
+        "reference_similarity": 0.386,
+        "composite_accuracy_0_100": 84.7
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "confirms this is treated as P0/urgent, engineering paged immediately",
+            "covered": true
+          },
+          {
+            "point": "explains restoration from nightly backup and the 24-hour risk window",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": false
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['confirms this is treated as P0/urgent, engineering paged immediately', 'explains restoration from nightly backup and the 24-hour risk window']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': False} | Lexical similarity to reference reply: 0.39 (guardrail signal only)",
+      "generated_reply": "Hi Alex,\n\nThanks for writing in about \"My task descriptions got wiped\". Here's what applies to your situation: Any reported data-loss bug is treated as P0: engineering is paged immediately, and the customer's workspace is restored from the most recent nightly backup (max 24 hours of data at risk) while the root cause is investigated.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-121",
+      "category": "Technical",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 1.0,
+        "reference_similarity": 0.399,
+        "composite_accuracy_0_100": 88.0
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "suggests trying an incognito window",
+            "covered": true
+          },
+          {
+            "point": "points to the status page",
+            "covered": true
+          },
+          {
+            "point": "offers escalation with browser/OS/timestamp details",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": true
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['suggests trying an incognito window', 'points to the status page', 'offers escalation with browser/OS/timestamp details']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': True} | Lexical similarity to reference reply: 0.40 (guardrail signal only)",
+      "generated_reply": "Hi Elena,\n\nThanks for writing in about \"App stuck on loading screen\". Here's what applies to your situation: For a stuck loading screen: first ask the customer to try an incognito window (rules out extensions) and confirm current status at status.nimbuscloud.com; if both are clean, escalate to on-call engineering with browser + OS + timestamp.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-223",
+      "category": "Cancellation",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 0.8,
+        "reference_similarity": 0.403,
+        "composite_accuracy_0_100": 85.1
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "confirms billing stops immediately",
+            "covered": true
+          },
+          {
+            "point": "explains the 30-day read-only grace period before deletion",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": false
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['confirms billing stops immediately', 'explains the 30-day read-only grace period before deletion']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': False} | Lexical similarity to reference reply: 0.40 (guardrail signal only)",
+      "generated_reply": "Hi Maria,\n\nThanks for writing in about \"Cancelling our plan\". Here's what applies to your situation: Cancelling stops future billing immediately but the account and its data remain accessible in read-only mode for 30 days before deletion, giving time to export anything needed.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-184",
+      "category": "Feature Requests",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 0.8,
+        "reference_similarity": 0.37,
+        "composite_accuracy_0_100": 84.4
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "explains requests go on the public roadmap board for voting",
+            "covered": true
+          },
+          {
+            "point": "avoids promising a specific ship date",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": false
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['explains requests go on the public roadmap board for voting', 'avoids promising a specific ship date']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': False} | Lexical similarity to reference reply: 0.37 (guardrail signal only)",
+      "generated_reply": "Hi Ngozi,\n\nThanks for writing in about \"Would love a dark mode option\". Here's what applies to your situation: All feature requests are logged in the public roadmap board and voted on by customers; product reviews the top-voted items quarterly, but no specific feature is ever promised a ship date in a support reply.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-175",
+      "category": "Bug Reports",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 1.0,
+        "reference_similarity": 0.4,
+        "composite_accuracy_0_100": 88.0
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "asks for browser/OS/screenshot to log it",
+            "covered": true
+          },
+          {
+            "point": "gives the 2-business-day triage timeline, not a fix promise",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": true
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['asks for browser/OS/screenshot to log it', 'gives the 2-business-day triage timeline, not a fix promise']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': True} | Lexical similarity to reference reply: 0.40 (guardrail signal only)",
+      "generated_reply": "Hi Elena,\n\nThanks for writing in about \"Visual bug on task board\". Here's what applies to your situation: Cosmetic/visual bugs are logged with browser + OS + screenshot and triaged within 2 business days; no workaround is promised for purely visual issues since they don't block functionality, only a fix timeline.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-231",
+      "category": "General Inquiry",
+      "scores": {
+        "policy_correctness": 1.0,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 1.0,
+        "reference_similarity": 0.541,
+        "composite_accuracy_0_100": 90.8
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "confirms the customer retains full data ownership",
+            "covered": true
+          },
+          {
+            "point": "confirms on-demand export is available anytime with no fee",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": true
+        }
+      },
+      "rationale": "Policy correctness 1.00 (invented facts: []) | Key points covered: ['confirms the customer retains full data ownership', 'confirms on-demand export is available anytime with no fee']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': True} | Lexical similarity to reference reply: 0.54 (guardrail signal only)",
+      "generated_reply": "Hi Noah,\n\nThanks for writing in about \"Who owns the data we put into Nimbus Cloud\". Here's what applies to your situation: Customers retain full ownership of all data entered into Nimbus Cloud at all times; full export (CSV and JSON) is available on-demand at any time, including during an active subscription or the 30-day post-cancellation window, with no extra fee.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    },
+    {
+      "id": "TCK-191",
+      "category": "Sales",
+      "scores": {
+        "policy_correctness": 0.8,
+        "keypoint_coverage": 1.0,
+        "tone_structure": 0.8,
+        "reference_similarity": 0.392,
+        "composite_accuracy_0_100": 77.8
+      },
+      "detail": {
+        "policy": {
+          "invented_numbers": [
+            "200"
+          ],
+          "policy_term_overlap": 1.0
+        },
+        "keypoints": [
+          {
+            "point": "explains this is routed to sales for custom pricing, not a published rate",
+            "covered": true
+          },
+          {
+            "point": "commits to a 1-business-day handoff",
+            "covered": true
+          }
+        ],
+        "tone": {
+          "has_greeting": true,
+          "has_signoff": true,
+          "reasonable_length": true,
+          "no_forbidden_phrases": true,
+          "empathy_present": false
+        }
+      },
+      "rationale": "Policy correctness 0.80 (invented facts: ['200']) | Key points covered: ['explains this is routed to sales for custom pricing, not a published rate', 'commits to a 1-business-day handoff']; missed: none | Tone/structure checks: {'has_greeting': True, 'has_signoff': True, 'reasonable_length': True, 'no_forbidden_phrases': True, 'empathy_present': False} | Lexical similarity to reference reply: 0.39 (guardrail signal only)",
+      "generated_reply": "Hi Sofia,\n\nThanks for writing in about \"Pricing for 200+ seats\". Here's what applies to your situation: Deals above 50 seats are routed to the sales team for custom volume pricing (not published rates); support's job is to collect seat count + timeline and hand off to sales within 1 business day, not to quote a number.\n\nCould you share a bit more detail (order/ticket number, screenshots, or timestamps) so I can confirm the specifics and get this fully sorted for you? I'll follow up as soon as I hear back.\n\nBest,\nNimbus Cloud Support",
+      "engine": "mock"
+    }
+  ],
+  "overall": {
+    "n": 30,
+    "mean_accuracy": 86.1,
+    "median_accuracy": 86.4,
+    "stdev_accuracy": 2.47,
+    "min_accuracy": 77.8,
+    "max_accuracy": 90.8,
+    "mean_by_category": {
+      "Bug Reports": 86.93,
+      "General Inquiry": 89.9,
+      "Account": 86.6,
+      "Complaints": 85.13,
+      "Cancellation": 84.87,
+      "Billing": 86.4,
+      "Onboarding": 86.45,
+      "Sales": 82.6,
+      "API": 85.2,
+      "Feature Requests": 85.4,
+      "Security": 86.0,
+      "Refunds": 84.7,
+      "Subscription": 86.4,
+      "Technical": 88.0
+    }
+  }
+}
